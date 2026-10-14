@@ -1,0 +1,11 @@
+name: Bug report
+description: Report a reproducibility or implementation problem
+body:
+  - type: textarea
+    attributes:
+      label: Reproduction steps and expected result
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Environment and error output (exclude credentials and raw data)
