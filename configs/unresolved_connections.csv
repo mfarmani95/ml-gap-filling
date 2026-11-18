@@ -1,0 +1,9 @@
+channels,issue,required_evidence,automatic_edges_allowed
+PIT501;PIT502;PIT503,Pressure-tap locations not verified; no all-pressure or pressure-to-all graph edges,2015 P&ID with feed/product/reject taps and membrane boundaries,false
+FIT504,Recirculation branch and relation to other flowmeters unknown,Meter location and signed RO control-volume diagram,false
+P502,Later schematic shows pump pair; 2015 arrangement not established,2015 pump/valve arrangement and duty selection,false
+P603,Implemented physical role unknown,2015 tag dictionary and PLC configuration,false
+AIT401,Hardness measurement known; direct flow/pressure relationship not established,Analyzer sampling location and treatment/quality model,false
+MV304,Drain role known; exact path and tank effect unresolved,UF valve-port diagram and backwash sequence,false
+FIT601,Backwash flow role known; exact meter boundary unresolved,Backwash P&ID,false
+P201;P202;P203;P204;P205;P206,Chemical labels differ in older diagrams; some invariant text has typos,2015 chemical tank labels and PLC tag sheet,false

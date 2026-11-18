@@ -1,0 +1,67 @@
+{
+  "policy": "configs/split_2015_v1.json",
+  "policy_sha256": "b9093418ae3a0f662a0d1d7c9678724dffaf2e80affd50ec4cbfbde6be773c84",
+  "recording": "Data/processed/swat_collection_v1/recordings/fb7bb0a9c10f86ad-dbc6f9.npz",
+  "periods": [
+    {
+      "name": "warmup",
+      "start": "2015-12-22 16:30:00",
+      "stop": "2015-12-22 22:00:00",
+      "use": "excluded",
+      "row_start": 0,
+      "row_stop": 19800,
+      "rows": 19800,
+      "hours": 5.5
+    },
+    {
+      "name": "train",
+      "start": "2015-12-22 22:00:00",
+      "stop": "2015-12-26 10:00:00",
+      "use": "fit",
+      "row_start": 19800,
+      "row_stop": 322200,
+      "rows": 302400,
+      "hours": 84.0
+    },
+    {
+      "name": "buffer_train_val",
+      "start": "2015-12-26 10:00:00",
+      "stop": "2015-12-26 11:00:00",
+      "use": "excluded",
+      "row_start": 322200,
+      "row_stop": 325800,
+      "rows": 3600,
+      "hours": 1.0
+    },
+    {
+      "name": "val",
+      "start": "2015-12-26 11:00:00",
+      "stop": "2015-12-27 05:00:00",
+      "use": "model_selection",
+      "row_start": 325800,
+      "row_stop": 390600,
+      "rows": 64800,
+      "hours": 18.0
+    },
+    {
+      "name": "buffer_val_test",
+      "start": "2015-12-27 05:00:00",
+      "stop": "2015-12-27 06:00:00",
+      "use": "excluded",
+      "row_start": 390600,
+      "row_stop": 394200,
+      "rows": 3600,
+      "hours": 1.0
+    },
+    {
+      "name": "test",
+      "start": "2015-12-27 06:00:00",
+      "stop": "2015-12-28 10:00:00",
+      "use": "final_evaluation",
+      "row_start": 394200,
+      "row_stop": 495000,
+      "rows": 100800,
+      "hours": 28.0
+    }
+  ]
+}

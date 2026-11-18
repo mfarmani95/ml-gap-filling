@@ -1,0 +1,12 @@
+pair,new_tier,evidence,strength,replicated_2023
+LIT101-LIT401,B,dynamic,0.82,False
+AIT201-FIT201,none,dynamic,0.3,False
+AIT202-AIT203,B,storage,0.68,False
+AIT203-FIT201,C,dynamic,0.48,True
+DPIT301-AIT503,B,dynamic,0.62,False
+FIT301-FIT601,none,dynamic,0.35,False
+LIT301-LIT401,A,dynamic,0.77,True
+AIT402-AIT502,A,dynamic,0.97,True
+FIT401-FIT501,A,dynamic,0.73,True
+AIT503-FIT601,B,storage,0.72,False
+PIT501-PIT503,A,dynamic,0.97,True

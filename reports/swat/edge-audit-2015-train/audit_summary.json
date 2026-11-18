@@ -1,0 +1,123 @@
+{
+  "null_sensor": {
+    "pairs": 300,
+    "null_max_quantiles": {
+      "0.1": 0.066,
+      "0.5": 0.181,
+      "0.9": 0.402,
+      "1.0": 0.615
+    },
+    "candidates_exceeding_null_max": 76,
+    "candidates": 76,
+    "non_candidates_exceeding_null_max": 123,
+    "pairs_null_max_above_0.3": 66,
+    "pairs_null_max_above_0.5": 14
+  },
+  "null_actuator": {
+    "pairs": 275,
+    "A_C_exceeding": 12,
+    "A_C": 12,
+    "null_max_median": 0.0021625429624833
+  },
+  "replication": {
+    "actuator_candidates_A_B_C": 97,
+    "actuator_B_untestable_2023": 23,
+    "actuator_B_untestable_2023_but_replicated_2020": 6,
+    "actuator_B_state_level_alone_ge_0.5": 18,
+    "sensor_candidates_untestable_2023": 0,
+    "sensor_candidates_lag_at_boundary": 16,
+    "sensor_candidates": 76
+  },
+  "usefulness": {
+    "300": {
+      "spearman_strength_vs_gain": 0.65199713565827,
+      "auc_strength_for_gain_ge_0.05": 0.8844753392916253,
+      "useful_pairs": 212,
+      "useful_pairs_in_S2": 60,
+      "useful_pairs_in_S4": 38,
+      "S2_pairs": 80,
+      "S2_pairs_useful": 60,
+      "median_gain_S2": 0.226461260733076,
+      "median_gain_S4_only": 0.13696171204233704,
+      "median_gain_other": 0.0029644753685744
+    },
+    "900": {
+      "spearman_strength_vs_gain": 0.6657780280274741,
+      "auc_strength_for_gain_ge_0.05": 0.882137377390542,
+      "useful_pairs": 308,
+      "useful_pairs_in_S2": 66,
+      "useful_pairs_in_S4": 43,
+      "S2_pairs": 80,
+      "S2_pairs_useful": 66,
+      "median_gain_S2": 0.39056054302121523,
+      "median_gain_S4_only": 0.17893699597740076,
+      "median_gain_other": 0.0100694417390037
+    }
+  },
+  "set_gain_median_over_targets": {
+    "300/single": {
+      "S2": 0.234,
+      "S2-3hop": 0.4,
+      "S2B": 0.512,
+      "S2B-3hop": 0.529,
+      "S4": 0.27,
+      "S4-3hop": 0.281,
+      "S5": 0.402,
+      "S5-3hop": 0.488,
+      "all": 0.293,
+      "all-sensors": -0.002,
+      "random-of-S2": -0.0,
+      "random-of-S2B": 0.247,
+      "random-of-S4": 0.002,
+      "random-of-S5": 0.053
+    },
+    "300/stage": {
+      "S2": 0.002,
+      "S2-3hop": -0.0,
+      "S2B": 0.207,
+      "S2B-3hop": 0.031,
+      "S4": 0.0,
+      "S4-3hop": 0.013,
+      "S5": 0.235,
+      "S5-3hop": 0.005,
+      "all": 0.039,
+      "all-sensors": 0.046,
+      "random-of-S2": -0.0,
+      "random-of-S2B": 0.04,
+      "random-of-S4": 0.002,
+      "random-of-S5": 0.015
+    },
+    "900/single": {
+      "S2": 0.537,
+      "S2-3hop": 0.537,
+      "S2B": 0.718,
+      "S2B-3hop": 0.717,
+      "S4": 0.395,
+      "S4-3hop": 0.419,
+      "S5": 0.645,
+      "S5-3hop": 0.714,
+      "all": 0.717,
+      "all-sensors": -0.112,
+      "random-of-S2": 0.007,
+      "random-of-S2B": 0.143,
+      "random-of-S4": 0.06,
+      "random-of-S5": 0.231
+    },
+    "900/stage": {
+      "S2": 0.371,
+      "S2-3hop": 0.0,
+      "S2B": 0.466,
+      "S2B-3hop": 0.0,
+      "S4": 0.006,
+      "S4-3hop": 0.141,
+      "S5": 0.39,
+      "S5-3hop": 0.013,
+      "all": -0.141,
+      "all-sensors": -0.186,
+      "random-of-S2": 0.053,
+      "random-of-S2B": 0.0,
+      "random-of-S4": 0.03,
+      "random-of-S5": 0.118
+    }
+  }
+}

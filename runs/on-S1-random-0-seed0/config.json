@@ -1,0 +1,17 @@
+{
+  "graph": "S1-random-0",
+  "name": "on-S1-random-0-seed0",
+  "seed": 0,
+  "steps": 15000,
+  "batch": 16,
+  "window": 1800,
+  "patch": 10,
+  "dim": 64,
+  "layers": 3,
+  "lr": 0.001,
+  "eval_every": 1000,
+  "val_stride": 300,
+  "eval_batch": 16,
+  "online": true,
+  "init": null
+}

@@ -36,3 +36,19 @@ they do not identify a complete physical graph.
 Recommended initial graph: one node per plant channel, sensor values as reconstruction
 outputs, actuator states as context. Keep documented process edges, documented control edges
 and learned statistical edges distinguishable. See `graph-design.md` for examples and sources.
+
+## Follow-up preparation
+
+The executable preparation workflow is `python -m swat_gapfill.prepare`.
+It removes 495,000 exact repeats and partitions the sorted records at
+2015-12-28 10:00:00. The normal-period candidate contains 496,800 rows;
+the attack-period normal-labeled partition contains 395,298 rows.
+See `reports/swat/preparation/PREPARATION.md` for the period-specific analysis.
+
+Within normal-period training, 24 sensor channels and 20 actuator channels are observed.
+All 24 observed sensors vary; 12 actuators vary and eight are constant in training.
+The seven unavailable channels are MV101, AIT201, MV201, P201, P202, P204 and MV303.
+Use 24 observed sensors as pilot targets. Keep the 51-channel schema for compatibility,
+but do not pretend unavailable nodes have known target values. A 44-observed-node pilot
+is possible; a full actuator-aware graph still requires the missing original measurements.
+The new normal-period split supersedes the earlier mixed-period exploratory split.

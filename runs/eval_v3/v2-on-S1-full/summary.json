@@ -1,0 +1,94 @@
+{
+  "run": "v2-on-S1-full",
+  "online": true,
+  "primary_nrmse_levelflow_long": 0.3311469624890451,
+  "primary_nmae_levelflow_long": 0.18733822748250464,
+  "levelflow_noact_nrmse": 0.5606301239815168,
+  "levelflow_block900_even_nrmse": 0.35241427493183497,
+  "overall_nrmse": 0.19456876797665815,
+  "overall_nmae": 0.11491891468815296,
+  "by_scenario": {
+    "block300": {
+      "nrmse": 0.19409,
+      "nmae": 0.11755,
+      "coverage90": 0.91046,
+      "change_corr": 0.40182
+    },
+    "block60": {
+      "nrmse": 0.15072,
+      "nmae": 0.09633,
+      "coverage90": 0.91622,
+      "change_corr": 0.37218
+    },
+    "block900": {
+      "nrmse": 0.25058,
+      "nmae": 0.15051,
+      "coverage90": 0.89591,
+      "change_corr": 0.3761
+    },
+    "block900_even": {
+      "nrmse": 0.24909,
+      "nmae": 0.15057,
+      "coverage90": 0.89497,
+      "change_corr": 0.37988
+    },
+    "block900_noact": {
+      "nrmse": 0.36716,
+      "nmae": 0.20294,
+      "coverage90": 0.86752,
+      "change_corr": 0.23179
+    },
+    "point": {
+      "nrmse": 0.06771,
+      "nmae": 0.03502,
+      "coverage90": 0.96187,
+      "change_corr": 0.79783
+    },
+    "stage300": {
+      "nrmse": 0.21465,
+      "nmae": 0.12507,
+      "coverage90": 0.90431,
+      "change_corr": 0.33272
+    },
+    "stage900": {
+      "nrmse": 0.28966,
+      "nmae": 0.16504,
+      "coverage90": 0.8857,
+      "change_corr": 0.29901
+    }
+  },
+  "primary_nodes": [
+    "FIT101",
+    "LIT101",
+    "FIT201",
+    "FIT301",
+    "LIT301",
+    "FIT401",
+    "LIT401",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT601"
+  ],
+  "cases": 22178,
+  "seconds": 128,
+  "config": {
+    "graph": "S1-full",
+    "name": "v2-on-S1-full",
+    "seed": 0,
+    "steps": 40000,
+    "batch": 16,
+    "window": 1800,
+    "patch": 10,
+    "dim": 64,
+    "layers": 3,
+    "lr": 0.001,
+    "eval_every": 1000,
+    "val_stride": 300,
+    "eval_batch": 16,
+    "online": true,
+    "model": "v2",
+    "refine_layers": 1,
+    "init": null
+  }
+}

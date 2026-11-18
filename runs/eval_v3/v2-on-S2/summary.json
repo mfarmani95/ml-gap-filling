@@ -1,0 +1,94 @@
+{
+  "run": "v2-on-S2",
+  "online": true,
+  "primary_nrmse_levelflow_long": 0.3995688731155781,
+  "primary_nmae_levelflow_long": 0.2019459360642978,
+  "levelflow_noact_nrmse": 0.4960276016208194,
+  "levelflow_block900_even_nrmse": 0.4002081524654505,
+  "overall_nrmse": 0.226830696823871,
+  "overall_nmae": 0.12480314450282266,
+  "by_scenario": {
+    "block300": {
+      "nrmse": 0.245,
+      "nmae": 0.12826,
+      "coverage90": 0.90909,
+      "change_corr": 0.38446
+    },
+    "block60": {
+      "nrmse": 0.17099,
+      "nmae": 0.10064,
+      "coverage90": 0.91768,
+      "change_corr": 0.38736
+    },
+    "block900": {
+      "nrmse": 0.29113,
+      "nmae": 0.16236,
+      "coverage90": 0.89124,
+      "change_corr": 0.35753
+    },
+    "block900_even": {
+      "nrmse": 0.28711,
+      "nmae": 0.16171,
+      "coverage90": 0.89065,
+      "change_corr": 0.3574
+    },
+    "block900_noact": {
+      "nrmse": 0.34634,
+      "nmae": 0.19541,
+      "coverage90": 0.86445,
+      "change_corr": 0.27453
+    },
+    "point": {
+      "nrmse": 0.06581,
+      "nmae": 0.03867,
+      "coverage90": 0.95238,
+      "change_corr": 0.82103
+    },
+    "stage300": {
+      "nrmse": 0.25625,
+      "nmae": 0.1379,
+      "coverage90": 0.90084,
+      "change_corr": 0.29346
+    },
+    "stage900": {
+      "nrmse": 0.3318,
+      "nmae": 0.18099,
+      "coverage90": 0.87991,
+      "change_corr": 0.26166
+    }
+  },
+  "primary_nodes": [
+    "FIT101",
+    "LIT101",
+    "FIT201",
+    "FIT301",
+    "LIT301",
+    "FIT401",
+    "LIT401",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT601"
+  ],
+  "cases": 22178,
+  "seconds": 99,
+  "config": {
+    "graph": "S2",
+    "name": "v2-on-S2",
+    "seed": 0,
+    "steps": 40000,
+    "batch": 16,
+    "window": 1800,
+    "patch": 10,
+    "dim": 64,
+    "layers": 3,
+    "lr": 0.001,
+    "eval_every": 1000,
+    "val_stride": 300,
+    "eval_batch": 16,
+    "online": true,
+    "model": "v2",
+    "refine_layers": 1,
+    "init": null
+  }
+}

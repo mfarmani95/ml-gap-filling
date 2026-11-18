@@ -1,0 +1,28 @@
+{
+  "rows": "2015 training period only",
+  "null": {
+    "method": "circular shift of the second channel, >= 3 h",
+    "draws": 19,
+    "strength": "max(|r| of 60/300/900 s increments over lags +/-300 s, storage change-vs-mean |r|) as in v3"
+  },
+  "gain": {
+    "folds": "6 contiguous blocks, leave-one-block-out",
+    "gaps": {
+      "300": {
+        "start_step": 60,
+        "horizon_step": 10
+      },
+      "900": {
+        "start_step": 120,
+        "horizon_step": 10
+      }
+    },
+    "target": "x(t) - x(t0-1) within the gap, causal (rows <= t)",
+    "self_model": "h/G and pre-gap 60 s slope * h/G",
+    "source_features": "change since t0-1 and running integral / G (actuators: indicator state==2)",
+    "gain": "1 - SSE(self+sources) / SSE(self), pooled over held-out folds",
+    "stage_outage": "sources in the target's stage removed"
+  },
+  "seed": 20261118,
+  "seconds": 1023
+}

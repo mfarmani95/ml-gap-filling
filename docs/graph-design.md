@@ -71,3 +71,9 @@ training scales, by gap duration and outage type. Do not pool raw errors across 
 units. Fit physical coefficients on clean training data; test tank balance only where units,
 flows and delays are documented. A level-change/flow correlation is not a conservation law.
 Offline pretraining followed by causal fine-tuning is an experiment, not an assumed benefit.
+
+## Physical variable reference
+
+See [physical-variables.md](physical-variables.md) and `configs/channel_dictionary.csv` for per-channel meanings, source conflicts and unresolved connections. A final graph must not silently treat unresolved connections as verified edges.
+
+See [connection-evidence.md](connection-evidence.md) for the source-backed relationship catalogue and unresolved mappings before selecting adjacency.

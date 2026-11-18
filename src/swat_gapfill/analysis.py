@@ -305,6 +305,8 @@ def audit(root, out):
     report = [
         "# SWaT local data audit",
         "",
+        "> Follow-up: [deduplicated period analysis and training recommendation](preparation/PREPARATION.md). When available, the normal-period split there supersedes the mixed-period exploratory split below.",
+        "",
         "Generated from original files without modifying them.",
         "",
         "## Coverage and provenance",

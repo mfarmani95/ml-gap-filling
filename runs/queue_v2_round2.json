@@ -1,0 +1,11 @@
+[
+  {"name": "v2-off-S2", "args": "--graph S2 --steps 40000 --batch 16 --eval-batch 16", "need_gb": 13},
+  {"name": "v2-on-S2", "args": "--graph S2 --online --steps 40000 --batch 16 --eval-batch 16", "need_gb": 13},
+  {"name": "v2-on-S1-full", "args": "--graph S1-full --online --steps 40000 --batch 16 --eval-batch 16", "need_gb": 16},
+  {"name": "v2-off-S1-full", "args": "--graph S1-full --steps 40000 --batch 16 --eval-batch 16", "need_gb": 16},
+  {"name": "v2-on-S0", "args": "--graph S0 --online --steps 40000 --batch 16 --eval-batch 16", "need_gb": 10},
+  {"name": "v2-off-S0", "args": "--graph S0 --steps 40000 --batch 16 --eval-batch 16", "need_gb": 10},
+  {"name": "v2-on-S1-random-0", "args": "--graph S1-random-0 --online --steps 40000 --batch 16 --eval-batch 16", "need_gb": 13},
+  {"name": "v2-off-S1-random-0", "args": "--graph S1-random-0 --steps 40000 --batch 16 --eval-batch 16", "need_gb": 13},
+  {"name": "v2-on-S2-from-offline", "args": "--graph S2 --online --steps 40000 --batch 16 --eval-batch 16 --init runs/v2-off-S2", "need_gb": 13, "after": "runs/v2-off-S2/result.json"}
+]

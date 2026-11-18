@@ -1,5 +1,12 @@
+# Data: only the processed 2015 recording, split, and shared analysis files (private repo;
+# see Data/README.md for the access terms)
 Data/**
+!Data/**/
 !Data/README.md
+!Data/processed/swat_collection_v1/manifest.json
+!Data/processed/swat_collection_v1/recordings/fb7bb0a9c10f86ad-dbc6f9.npz
+!Data/processed/swat_split_2015_v1/*
+!Data/shared/**
 Doc/
 .venv/
 __pycache__/
@@ -9,8 +16,16 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+# Reports: only the current analyses and results
 reports/**
+!reports/**/
 !reports/.gitkeep
+!reports/swat/edge-analysis-2015-train/**
+!reports/swat/edge-audit-2015-train/**
+!reports/swat/graph-s2-data/**
+!reports/swat/graph-s4-physical/**
+!reports/swat/gnn-results/**
+!reports/swat/gnn-results-v3/**
 .env
 .env.*
 .DS_Store
@@ -18,3 +33,20 @@ reports/**
 .agents/
 .aws/
 .codex/
+# Runs: configs, logs, metrics, evaluation v3, and v2 checkpoints (not last.pt, not logs/)
+runs/**
+!runs/**/
+!runs/README.md
+!runs/queue_*.json
+!runs/*/config.json
+!runs/*/result.json
+!runs/*/log.jsonl
+!runs/*/val_metrics.csv
+!runs/*/val_summary.csv
+!runs/v2-*/best.pt
+!runs/baselines/*.csv
+!runs/eval_v3/*/summary.json
+!runs/eval_v3/*/cells.csv
+!runs/eval_v3/*/sums.csv.gz
+runs/logs/
+example_*.png

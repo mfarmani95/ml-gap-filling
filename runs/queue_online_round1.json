@@ -1,0 +1,8 @@
+[
+  {"name": "on-S2-seed0", "args": "--graph S2 --online --batch 16 --eval-batch 16", "need_gb": 13},
+  {"name": "on-S0-seed0", "args": "--graph S0 --online --batch 16 --eval-batch 16", "need_gb": 9},
+  {"name": "on-S1-full-seed0", "args": "--graph S1-full --online --batch 16 --eval-batch 16", "need_gb": 16},
+  {"name": "on-S1-random-0-seed0", "args": "--graph S1-random-0 --online --batch 16 --eval-batch 16", "need_gb": 13},
+  {"name": "on-S2-from-offline-seed0", "args": "--graph S2 --online --batch 16 --eval-batch 16 --init runs/S2-seed0", "need_gb": 13, "after": "runs/S2-seed0/result.json"},
+  {"name": "on-S0-from-offline-seed0", "args": "--graph S0 --online --batch 16 --eval-batch 16 --init runs/S0-seed0", "need_gb": 9, "after": "runs/S0-seed0/result.json"}
+]
