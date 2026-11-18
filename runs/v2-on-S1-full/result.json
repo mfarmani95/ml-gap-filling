@@ -1,0 +1,18 @@
+{
+  "name": "v2-on-S1-full",
+  "graph": "S1-full",
+  "relations": [
+    "full"
+  ],
+  "parameters": 304978,
+  "edges_per_relation": {
+    "full": 2756
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "best_step": 35000,
+  "val_overall_mae": 0.11491877176014181,
+  "train_minutes": 539.1
+}

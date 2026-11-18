@@ -1,0 +1,43 @@
+{
+  "split_summary": "Data/processed/swat_split_2015_v1/split_summary.json",
+  "train_rows": [
+    19800,
+    322200
+  ],
+  "horizons_s": [
+    60,
+    300,
+    900
+  ],
+  "max_lag_s": 300,
+  "block_s": 21600,
+  "slow_window_s": 3601,
+  "event_horizon_s": 900,
+  "min_switches_for_varying": 10,
+  "co_switch_window_s": 10,
+  "ridge": {
+    "horizon_s": 300,
+    "stride": 5,
+    "alpha": 0.001,
+    "cv": "leave-one-6h-block-out within training",
+    "features": "300 s change and 300 s mean of every other sensor (offline, lag 0; AIT401 excluded) plus time fraction in each state of varying actuators"
+  },
+  "replication": {
+    "2023_dec": "f3e8efecb2d00f5a-dc937b",
+    "2020_jun22a": "2c8615b5fd2e9e54-3d92f5"
+  },
+  "varying_actuators": [
+    "MV101",
+    "P101",
+    "MV201",
+    "P203",
+    "P205",
+    "MV301",
+    "MV302",
+    "MV303",
+    "MV304",
+    "P302",
+    "P602"
+  ],
+  "runtime_s": 513.9
+}

@@ -1,0 +1,57 @@
+{
+  "scenario": "S2B",
+  "tiers": [
+    "A",
+    "B",
+    "C"
+  ],
+  "nodes": 53,
+  "groups": {
+    "AG_transfer": [
+      "MV201",
+      "P101",
+      "P203"
+    ],
+    "AG_backwash": [
+      "MV301",
+      "P602"
+    ]
+  },
+  "evidence_edges": 139,
+  "membership_edges": 5,
+  "messages_including_reverse": 288,
+  "relations": {
+    "group_membership": 0,
+    "statistical_dynamic": 1,
+    "statistical_state_level": 2,
+    "statistical_storage": 3,
+    "statistical_switch_response": 4
+  },
+  "targets_without_neighbours": [
+    "FIT502",
+    "FIT503",
+    "PIT502"
+  ],
+  "nodes_without_neighbours": [
+    "AIT401",
+    "FIT502",
+    "FIT503",
+    "FIT504",
+    "P102",
+    "P201",
+    "P202",
+    "P204",
+    "P206",
+    "P301",
+    "P401",
+    "P402",
+    "P403",
+    "P404",
+    "P501",
+    "P502",
+    "P601",
+    "P603",
+    "PIT502",
+    "UV401"
+  ]
+}

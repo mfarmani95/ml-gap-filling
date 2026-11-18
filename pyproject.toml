@@ -14,6 +14,8 @@ dev = ["pytest>=8,<9", "ruff>=0.11,<1", "build>=1.2,<2"]
 
 [project.scripts]
 swat-analyze = "swat_gapfill.analysis:main"
+swat-prepare = "swat_gapfill.prepare:main"
+swat-build-graph = "swat_gapfill.graph:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

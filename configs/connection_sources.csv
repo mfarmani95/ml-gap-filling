@@ -1,0 +1,5 @@
+source_id,title,url,scope,limitation
+S1,Mathur and Tippenhauer: SWaT testbed (2016),https://research.scy-phy.net/swat.pdf,Figure 2; Section II,Overview; incomplete tag coverage; units and thresholds require independent checking
+S2,SUTD invariant-generation disclosure US20200311283A1,https://patents.google.com/patent/US20200311283A1/en,Tables 5 and 6; component descriptions,Some published expressions have obvious transcription errors; use qualitative dependencies only; validate 2015 PLC logic
+S3,Finding Causally Different Tests for an Industrial Control System (ICSE 2023),https://cposkitt.github.io/files/publications/causal_fuzzing_icse23.pdf,Figure 2; Section II discussion of UF interventions,Depicts a later configuration with additional tags; verify compatibility with December 2015
+S4,iTrust SWaT physical process,https://www.sutd.edu.sg/itrust/swat/,Physical process description and block diagram link,"Current architecture, not a complete 2015 P&ID"

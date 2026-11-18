@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "decided": "2026-11-15",
+  "recording_file_id": "fb7bb0a9c10f86ad-dbc6f9",
+  "recording": "SWaT 2015 normal v1 (canonical normal, 1 s, 495,000 rows)",
+  "rationale": "Chronological split inside one clean normal recording. Start-up excluded because P402/UV401/P501 switch only once at start-up and tanks are still filling; analyzer drift (AIT402/AIT502) continues through the week, so the test period partly extrapolates. Buffers are at least one maximum window length (1 h).",
+  "periods": [
+    {"name": "warmup", "start": "2015-12-22 16:30:00", "stop": "2015-12-22 22:00:00", "use": "excluded"},
+    {"name": "train", "start": "2015-12-22 22:00:00", "stop": "2015-12-26 10:00:00", "use": "fit"},
+    {"name": "buffer_train_val", "start": "2015-12-26 10:00:00", "stop": "2015-12-26 11:00:00", "use": "excluded"},
+    {"name": "val", "start": "2015-12-26 11:00:00", "stop": "2015-12-27 05:00:00", "use": "model_selection"},
+    {"name": "buffer_val_test", "start": "2015-12-27 05:00:00", "stop": "2015-12-27 06:00:00", "use": "excluded"},
+    {"name": "test", "start": "2015-12-27 06:00:00", "stop": "2015-12-28 10:00:00", "use": "final_evaluation"}
+  ],
+  "interval_convention": "start inclusive, stop exclusive",
+  "unscored_targets": {
+    "AIT401": "Reads 0 until about 2015-12-23 12:00, then constant 148.8: no usable variation",
+    "FIT504": "Near-constant after warm-up (std about 0.002); scored only descriptively if at all"
+  },
+  "generalisation_tests": {
+    "2023_december": {"file_id": "f3e8efecb2d00f5a-dc937b", "note": "Minute-truncated timestamps; rebuild as minute + row position (60 rows per minute, verified continuous). Several operating modes."},
+    "2020_june_22": {"file_ids": ["2c8615b5fd2e9e54-3d92f5", "6007b2db84210845-b18627"], "note": "1 s, all 51 core channels"}
+  }
+}

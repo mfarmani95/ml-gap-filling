@@ -1,0 +1,10 @@
+path_id,upstream_equipment,downstream_equipment,associated_channels,condition,source_id,locator,uncertainty,is_official_pipe_id
+R01,Raw-water supply,T101,MV101;FIT101,Supply/inlet mode,S3,Figure 2; process description,Other returns and drains need mapping,false
+R02,T101,Chemical dosing and T301,P101;P102;FIT201;MV201,Transfer mode,S3,Figure 2; process description,Chemical additions and sensor positions,false
+R03,T301,UF and T401,P301;P302;FIT301;MV302,Filtration mode,S3,Figure 2; process description,Backwash branches change boundaries,false
+R04,T401,UV and RO inlet,P401;P402;FIT401;UV401,Feed/dechlorination mode,S1,Figure 2; process description,Dosing line and downstream pump boundary,false
+R05,RO inlet,RO membrane,P501;FIT501,RO production mode,S3,Figure 2; process description,P502 arrangement and recirculation,false
+R06,RO membrane,Permeate storage,FIT502;AIT504,Permeate production,S3,Figure 2; process description,Tank identifier varies across publications,false
+R07,RO membrane,Reject/backwash storage,FIT503,Reject production,S3,Figure 2; process description,Tank identifier varies across publications,false
+R08,Backwash storage,UF membrane cleaning path,P602;MV301;MV303;MV304,Backwash/drain sequence,S1,Figure 2; process description,Individual valve ports not resolved by overview,false
+R09,Permeate storage,T101,P601,Return/recycle mode,S3,Figure 2; process description,All gating conditions not in CSV,false

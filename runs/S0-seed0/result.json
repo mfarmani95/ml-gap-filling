@@ -1,0 +1,12 @@
+{
+  "name": "S0-seed0",
+  "graph": "S0",
+  "relations": [],
+  "parameters": 221412,
+  "edges_per_relation": {},
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "best_step": 14000,
+  "val_overall_mae": 0.17922721681235534,
+  "train_minutes": 138.1
+}

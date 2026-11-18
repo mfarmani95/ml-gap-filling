@@ -1,0 +1,10 @@
+[
+  {"name": "v2-on-S4", "args": "--graph S4 --online --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 13, "eval_v3": true},
+  {"name": "v2-on-S5", "args": "--graph S5 --online --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 15, "eval_v3": true},
+  {"name": "v2-on-S2B", "args": "--graph S2B --online --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 18, "eval_v3": true},
+  {"name": "v2-on-R-S5-0", "args": "--graph R-S5-0 --online --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 15, "eval_v3": true},
+  {"name": "v2-on-S2bw", "args": "--graph S2bw --online --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 13, "eval_v3": true},
+  {"name": "v2-on-R-S2-0", "args": "--graph R-S2-0 --online --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 12, "eval_v3": true},
+  {"name": "v2-off-S5", "args": "--graph S5 --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 15, "eval_v3": true},
+  {"name": "v2-off-S4", "args": "--graph S4 --steps 40000 --batch 16 --eval-batch 16 --seed 0", "need_gb": 13, "eval_v3": true}
+]
