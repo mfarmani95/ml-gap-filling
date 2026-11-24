@@ -22,8 +22,28 @@ from swat_gapfill.gnn.model import (
     SpatioTemporalImputer,
     imputation_loss,
 )
+from swat_gapfill.gnn.physics import PhysicsLoss, load_physics_config, physics_objective
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def code_version():
+    """Git commit and whether tracked files differ from it (recorded with every run)."""
+    import subprocess
+
+    try:
+        head = subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True
+        ).stdout.strip()
+        dirty = subprocess.run(
+            ["git", "status", "--porcelain", "--untracked-files=no"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+        ).stdout.strip()
+        return {"commit": head, "dirty": bool(dirty)}
+    except (OSError, subprocess.CalledProcessError):
+        return {"commit": None, "dirty": None}
 
 
 def parse():
@@ -45,6 +65,12 @@ def parse():
     p.add_argument("--model", default="v2", choices=["v1", "v2"])
     p.add_argument("--refine-layers", type=int, default=1)
     p.add_argument("--init", default=None, help="offline run directory or best.pt to start from")
+    p.add_argument("--physics-config", default=None, help="fixed physics parameters (JSON)")
+    p.add_argument("--lambda-mass", type=float, default=0.0)
+    p.add_argument("--lambda-act", type=float, default=0.0)
+    p.add_argument(
+        "--grad-diagnostics", action="store_true", help="log per-term gradient norms (pilots)"
+    )
     return p.parse_args()
 
 
@@ -116,6 +142,19 @@ def main():
     generator = torch.Generator(device=device).manual_seed(args.seed)
     rng = np.random.default_rng(args.seed)
 
+    physics = None
+    if args.physics_config:
+        physics = PhysicsLoss(
+            plant.nodes,
+            plant.mean,
+            plant.scale,
+            load_physics_config(args.physics_config),
+            use_mass=True,
+            use_act=True,
+        ).to(device)
+    elif args.lambda_mass or args.lambda_act:
+        raise SystemExit("physics weights need --physics-config")
+
     def fill(features, states, values, visible):
         with torch.autocast("cuda", dtype=torch.bfloat16):
             mean, log_var = model(features, states)
@@ -136,6 +175,10 @@ def main():
             json.dumps({k: np.flatnonzero(v).tolist() for k, v in relations.items()}).encode()
         ).hexdigest(),
         "torch": torch.__version__,
+        "code": code_version(),
+        "physics_config_sha1": hashlib.sha1(Path(args.physics_config).read_bytes()).hexdigest()
+        if args.physics_config
+        else None,
     }
     print(json.dumps(meta), flush=True)
     log.write(json.dumps({"meta": meta}) + "\n")
@@ -157,8 +200,28 @@ def main():
             mean, log_var = model(features, states)
         weight = (hidden & scored).float()
         loss, mse = imputation_loss(mean.float(), log_var.float(), values, weight)
+        mass = act = None
+        if physics is not None:  # draws no random numbers: sampling is unchanged
+            with torch.set_grad_enabled(bool(args.lambda_mass or args.lambda_act)):
+                mass, act, parts = physics(mean.float(), values, present, hidden)
+        total = (
+            physics_objective(loss, mass, act, args.lambda_mass, args.lambda_act)
+            if physics is not None
+            else loss
+        )
+        grad_norms = None
+        if args.grad_diagnostics and physics is not None and step % 100 == 0:
+            grad_norms = {}
+            named = [p for p in model.parameters() if p.requires_grad]
+            for key, term in (("base", loss), ("mass", mass), ("act", act)):
+                if term is None or not term.requires_grad:
+                    continue
+                grads = torch.autograd.grad(term, named, retain_graph=True, allow_unused=True)
+                grad_norms[key] = float(
+                    torch.sqrt(sum((g.float() ** 2).sum() for g in grads if g is not None))
+                )
         optimizer.zero_grad(set_to_none=True)
-        loss.backward()
+        total.backward()
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
         optimizer.step()
         schedule.step()
@@ -175,6 +238,17 @@ def main():
                         ),
                         "lr": schedule.get_last_lr()[0],
                         "elapsed_s": round(time.time() - began, 1),
+                        **(
+                            {
+                                "total": float(total.item()),
+                                "mass": float(mass.item()),
+                                "act": float(act.item()),
+                                "parts": {k: round(float(v), 5) for k, v in parts.items()},
+                            }
+                            if physics is not None
+                            else {}
+                        ),
+                        **({"grad_norms": grad_norms} if grad_norms else {}),
                     }
                 )
                 + "\n"
