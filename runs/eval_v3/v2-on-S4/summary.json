@@ -1,0 +1,94 @@
+{
+  "run": "v2-on-S4",
+  "online": true,
+  "primary_nrmse_levelflow_long": 0.2744668157601628,
+  "primary_nmae_levelflow_long": 0.16555824424248447,
+  "levelflow_noact_nrmse": 0.5918493538731339,
+  "levelflow_block900_even_nrmse": 0.2698524569605192,
+  "overall_nrmse": 0.17658846485215715,
+  "overall_nmae": 0.10952738562068919,
+  "by_scenario": {
+    "block300": {
+      "nrmse": 0.16391,
+      "nmae": 0.10868,
+      "coverage90": 0.92131,
+      "change_corr": 0.37179
+    },
+    "block60": {
+      "nrmse": 0.13828,
+      "nmae": 0.09352,
+      "coverage90": 0.91863,
+      "change_corr": 0.37592
+    },
+    "block900": {
+      "nrmse": 0.21188,
+      "nmae": 0.13751,
+      "coverage90": 0.90426,
+      "change_corr": 0.35155
+    },
+    "block900_even": {
+      "nrmse": 0.21177,
+      "nmae": 0.13762,
+      "coverage90": 0.90356,
+      "change_corr": 0.35319
+    },
+    "block900_noact": {
+      "nrmse": 0.42568,
+      "nmae": 0.26339,
+      "coverage90": 0.79525,
+      "change_corr": 0.13556
+    },
+    "point": {
+      "nrmse": 0.06383,
+      "nmae": 0.03587,
+      "coverage90": 0.95796,
+      "change_corr": 0.85813
+    },
+    "stage300": {
+      "nrmse": 0.20259,
+      "nmae": 0.1211,
+      "coverage90": 0.91073,
+      "change_corr": 0.3082
+    },
+    "stage900": {
+      "nrmse": 0.27904,
+      "nmae": 0.16048,
+      "coverage90": 0.89297,
+      "change_corr": 0.26347
+    }
+  },
+  "primary_nodes": [
+    "FIT101",
+    "LIT101",
+    "FIT201",
+    "FIT301",
+    "LIT301",
+    "FIT401",
+    "LIT401",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT601"
+  ],
+  "cases": 22178,
+  "seconds": 339,
+  "config": {
+    "graph": "S4",
+    "name": "v2-on-S4",
+    "seed": 0,
+    "steps": 40000,
+    "batch": 16,
+    "window": 1800,
+    "patch": 10,
+    "dim": 64,
+    "layers": 3,
+    "lr": 0.001,
+    "eval_every": 1000,
+    "val_stride": 300,
+    "eval_batch": 16,
+    "online": true,
+    "model": "v2",
+    "refine_layers": 1,
+    "init": null
+  }
+}

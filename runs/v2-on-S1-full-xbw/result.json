@@ -1,0 +1,20 @@
+{
+  "name": "v2-on-S1-full-xbw",
+  "graph": "S1-full-xbw",
+  "relations": [
+    "full"
+  ],
+  "parameters": 304978,
+  "edges_per_relation": {
+    "full": 2748
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "edges_sha1": "b892e754913ba1b053c54a4e6cf01ffa3c73e231",
+  "torch": "2.5.1+cu124",
+  "best_step": 40000,
+  "val_overall_mae": 0.11472561118606217,
+  "train_minutes": 279.0
+}

@@ -11,6 +11,7 @@ Missing runs are skipped. One seed per configuration: intervals reflect validati
 variability only, not training-seed variability.
 """
 
+import argparse
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -102,6 +103,23 @@ def load():
 
 
 def main():
+    global OUT
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, default=OUT)
+    parser.add_argument("--require-complete", action="store_true")
+    args = parser.parse_args()
+    OUT = args.output_dir
+    if args.require_complete:
+        missing = [
+            run
+            for run in ONLINE + OFFLINE
+            if not (EVAL / run / "summary.json").exists()
+            or not (EVAL / run / "sums.csv.gz").exists()
+        ]
+        if missing:
+            raise ValueError(f"Incomplete validation exports: {missing}")
+        if OUT.exists():
+            raise FileExistsError(f"Preserving previous analysis: {OUT}")
     OUT.mkdir(parents=True, exist_ok=True)
     sums = load()
     rows, channel_rows, cs_rows = [], [], []

@@ -29,3 +29,9 @@ Naming:
 back-fill, and linear interpolation. `queue_*.json` lists the jobs of each training round.
 Comparison tables and figures: `reports/swat/gnn-results/` (v2) and
 `reports/swat/gnn-results-v3/` (v3).
+
+The completed 19-Nov-2026 comparison of all validation-v3 runs is in
+`reports/swat/gnn-results-v3-completed-20261119/REPORT.md`.
+It preserves the earlier v3 snapshot and adds paired-bootstrap results for all
+new S4/S5, tier-B, random-control and backwash experiments. It reads validation
+exports only; no new training, test evaluation or physics loss is introduced.

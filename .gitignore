@@ -26,6 +26,8 @@ reports/**
 !reports/swat/graph-s4-physical/**
 !reports/swat/gnn-results/**
 !reports/swat/gnn-results-v3/**
+!reports/swat/gnn-results-v3-completed-20261119/**
+!reports/swat/physics-phase-20261123/**
 .env
 .env.*
 .DS_Store
@@ -48,5 +50,9 @@ runs/**
 !runs/eval_v3/*/summary.json
 !runs/eval_v3/*/cells.csv
 !runs/eval_v3/*/sums.csv.gz
+!runs/eval_physics/*/*
+!runs/pilots/*/config.json
+!runs/pilots/*/log.jsonl
+!runs/p5-*/best.pt
 runs/logs/
 example_*.png
