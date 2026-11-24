@@ -66,6 +66,11 @@ def main():
                 f"scripts/train_gnn.py --name {job['name']} {job['args']} "
                 f"> runs/logs/{job['name']}.log 2>&1"
             )
+            if job.get("eval_physics"):  # physical-consistency evaluation (same GPU)
+                command += (
+                    f" && CUDA_VISIBLE_DEVICES={gpu} PYTHONPATH=src .venv/bin/python "
+                    f"scripts/evaluate_physics.py {job['name']} >> runs/logs/{job['name']}.log 2>&1"
+                )
             if job.get("eval_v3"):  # score the new checkpoint with evaluation v3 (same GPU)
                 command += (
                     f" && CUDA_VISIBLE_DEVICES={gpu} PYTHONPATH=src .venv/bin/python "
