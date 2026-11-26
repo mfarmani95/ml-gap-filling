@@ -1,0 +1,16 @@
+{
+  "name": "S1-full-seed0",
+  "graph": "S1-full",
+  "relations": [
+    "full"
+  ],
+  "parameters": 245988,
+  "edges_per_relation": {
+    "full": 2756
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "best_step": 15000,
+  "val_overall_mae": 0.1462218982531839,
+  "train_minutes": 158.0
+}

@@ -1,0 +1,75 @@
+{
+  "run": "baseline:locf",
+  "online": false,
+  "primary_nrmse_levelflow_long": 0.8063767884432124,
+  "primary_nmae_levelflow_long": 0.4206984231410678,
+  "levelflow_noact_nrmse": 0.9312333813174242,
+  "levelflow_block900_even_nrmse": 0.9312333813174242,
+  "overall_nrmse": 0.3979538366667348,
+  "overall_nmae": 0.21000660890804743,
+  "by_scenario": {
+    "block300": {
+      "nrmse": 0.40923,
+      "nmae": 0.19903,
+      "coverage90": 0.0,
+      "change_corr": NaN
+    },
+    "block60": {
+      "nrmse": 0.27407,
+      "nmae": 0.1295,
+      "coverage90": 0.0,
+      "change_corr": NaN
+    },
+    "block900": {
+      "nrmse": 0.60749,
+      "nmae": 0.3467,
+      "coverage90": 0.0,
+      "change_corr": NaN
+    },
+    "block900_even": {
+      "nrmse": 0.59488,
+      "nmae": 0.3422,
+      "coverage90": 0.0,
+      "change_corr": NaN
+    },
+    "block900_noact": {
+      "nrmse": 0.59488,
+      "nmae": 0.3422,
+      "coverage90": 0.0,
+      "change_corr": NaN
+    },
+    "point": {
+      "nrmse": 0.06483,
+      "nmae": 0.03029,
+      "coverage90": 0.0,
+      "change_corr": 0.90016
+    },
+    "stage300": {
+      "nrmse": 0.40884,
+      "nmae": 0.20118,
+      "coverage90": 0.0,
+      "change_corr": NaN
+    },
+    "stage900": {
+      "nrmse": 0.62327,
+      "nmae": 0.35334,
+      "coverage90": 0.0,
+      "change_corr": NaN
+    }
+  },
+  "primary_nodes": [
+    "FIT101",
+    "LIT101",
+    "FIT201",
+    "FIT301",
+    "LIT301",
+    "FIT401",
+    "LIT401",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT601"
+  ],
+  "cases": 22178,
+  "seconds": 23
+}

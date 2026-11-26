@@ -12,7 +12,7 @@ Companion documents:
 - [edge-analysis-2015-train.md](edge-analysis-2015-train.md): the v3 edge analysis audited here.
 - [gnn-gapfill-report.md](gnn-gapfill-report.md): rounds 1–2 of the GNN.
 
-> **Draft.** Sections A and B are complete. The S4, S5, S2B and random-control GNN runs are still training; section C (reconstruction results) and D (recommendations) will be added when they finish. Current validation results for the completed models are in `reports/swat/gnn-results-v3/`.
+> **Completed 19 November 2026.** All new graph jobs and validation-v3 comparisons are complete. Sections C and D report results and limitations; the final test remains unopened.
 
 <!-- SUMMARY -->
 
@@ -144,7 +144,7 @@ The complete record per relation is in `reports/swat/graph-s4-physical/s4_docume
 - the controller edges into the transfer and UF pumps.
 
 **Unresolved and unobservable channels:**
-- **PIT501/PIT502/PIT503:** pressure-tap locations are not given in any inspected source; S3 Figure 2 shows no PIT. No S4 edge was invented. PIT501 and PIT503 keep their S2 edges in S5. **PIT502 has no neighbour in any graph**, and no channel helps reconstruct it (gain ≤ 0.04).
+- **PIT501/PIT502/PIT503:** pressure-tap locations are not given in any inspected source; S3 Figure 2 shows no PIT. No S4 edge was invented. PIT501 and PIT503 keep their S2 edges in S5. **PIT502 has no neighbour in S2/S4/S5**, and no channel helps reconstruct it (gain ≤ 0.04).
 - **FIT502 and FIT503:** documented only through FIT501. Their reconstruction gain from any source is about 0.01, so they are practically unobservable at 1 s (FIT502 is noise-dominated).
 - **FIT504, P502, P603 and MV304:** roles or paths are not established. MV304 switches 584 times but has no documented edge.
 - **14 constant actuators** cannot be informative in 2015. Their documented relations are listed but excluded.
@@ -191,3 +191,100 @@ Tables in `graph_tables/`:
 ![Structure](../reports/swat/graph-s4-physical/figures/g3_stage_connectivity_degree.png)
 
 <!-- RESULTS -->
+
+## C. Completed reconstruction results — 19 November 2026
+
+All nine new jobs finished 40,000 steps and have complete validation-v3 exports.
+The [full report and reproducibility audit](../reports/swat/gnn-results-v3-completed-20261119/REPORT.md)
+compares 18 trained models plus two compatible baselines. No test observations,
+attack data or new external recording measurements were read. No model was
+trained or re-evaluated for this analysis: raw validation sums were reaggregated.
+
+The prespecified primary endpoint is macro nRMSE over 11 level/flow sensors and
+5/15-minute single-sensor/stage gaps, scaled by training standard deviations.
+All 20 exports have identical scenario/hour/channel counts: 22,178 validation
+cases, 23 scored sensors and 18 hourly blocks. Each checkpoint's saved attention
+mask matches the reconstructed graph; new jobs also match their saved graph
+hashes. Export files lack inference-time weight hashes, so current checkpoint
+hashes are snapshots, not retrospective proof of historical inference bytes.
+
+| run | primary_nrmse | overall_nrmse | change_corr_levelflow_long |
+| --- | --- | --- | --- |
+| v2-on-S0 | 0.6004 | 0.3180 | 0.1838 |
+| v2-on-S2 | 0.3996 | 0.2268 | 0.4139 |
+| v2-on-S2bw | 0.3164 | 0.1997 | 0.4960 |
+| v2-on-S2B | 0.2923 | 0.1749 | 0.4992 |
+| v2-on-S4 | 0.2745 | 0.1766 | 0.5127 |
+| v2-on-R-S5-0 | 0.4138 | 0.2260 | 0.3801 |
+| v2-on-S5 | 0.2938 | 0.1870 | 0.4928 |
+| v2-on-S1-full | 0.3311 | 0.1946 | 0.4686 |
+
+**S4 wins the online primary endpoint**, 31.3% below S2 and 17.1% below fully
+connected. S2B wins overall online nRMSE (0.1749 vs S4 0.1766). S5 improves on
+S2 but is worse than S4 on the online primary endpoint. Distinguish these goals.
+
+Paired 95% hourly-block intervals, difference B−A:
+
+| Contrast | Primary nRMSE difference | 95% interval |
+|---|---:|---|
+| S4 − S2 | −0.1251 | [−0.1386, −0.1111] |
+| S5 − S2 | −0.1058 | [−0.1148, −0.0961] |
+| S5 − S4 | +0.0193 | [+0.0113, +0.0272] |
+| S5 − R-S5 | −0.1201 | [−0.1590, −0.0727] |
+| S2B − S2 | −0.1073 | [−0.1182, −0.0955] |
+
+The intervals resample 18 validation-time blocks (4,000 paired draws). They do
+not cover training-seed or rewiring variability. Windows overlap, many contrasts
+are reported without multiplicity adjustment, and validation also selects the
+checkpoint. These are conditional development results, not final held-out scores.
+Some best checkpoints are near/at 40,000 steps; equal budgets do not establish
+equal convergence.
+
+### C1. The targeted backwash hypothesis
+
+FIT601 long-gap nRMSE falls 1.1659→0.0900 when backwash edges are added to S2;
+S4/S5 reach about 0.095. Removing eight corresponding messages from fully
+connected raises FIT601 nRMSE 0.1759→0.2434 and primary error 0.3311→0.3409.
+The removal fixes parameter count; the addition introduces a relation type and
+extra parameters, so it is not an isolated edge-only capacity control.
+
+Benefits are not universal: FIT503 does not improve, and FIT502/PIT502 remain
+weakly reconstructable in this recording/resolution. PIT502 lacks evidence
+neighbors in S2/S4/S5, but dense/randomized graphs can connect it without
+necessarily supplying useful information.
+
+### C2. Missing actuators change the ranking
+
+On matched 15-minute gap cases, hiding all actuator states raises level/flow
+nRMSE 0.2699→0.5918 for S4, versus 0.4002→0.4960 for S2. Hidden-actuator S5
+is 0.5597, nearly tied with fully connected 0.5606; that conditional interval
+crosses zero. Documentary paths help when their source states are available,
+but this advantage is not robust to simultaneous actuator outages. Such outage
+training has not been performed here.
+
+### C3. Offline and uncertainty
+
+Offline S4/S5 primary errors are nearly tied (0.2643/0.2654); S5 has lowest
+offline overall nRMSE (0.1531). This descriptive near-tie is not an equivalence
+test. Online S4 level/flow change correlation is 0.513 versus S2 0.414.
+Long-gap nominal 90% coverage is S4 0.907 and S5 0.879; per-channel and outage
+coverage must be inspected before claiming calibration.
+
+## D. Recommendations after completion
+
+1. Retain S4 as the online primary candidate, S2B as the statistical expansion,
+   and S5 as an offline/overall comparator. No numerical physics loss was used.
+2. Replicate training seeds and role-preserving rewirings; add an S4-matched
+   capacity control. One graph realization cannot establish a general result.
+3. Keep the backwash addition/removal as the clearest engineering hypothesis.
+   More statistical edges or the union graph are not automatically better.
+4. Study missing actuators and interval coverage explicitly. Outage training,
+   relation gating and sensor-only paths are future options, not implemented
+   improvements in these runs.
+5. Freeze selection before opening the 2015 test. A fixed-graph 2020 check is
+   more independent than 2023, which already influenced S2 selection.
+
+![Completed primary comparison](../reports/swat/gnn-results-v3-completed-20261119/figures/v3_primary_endpoint.png)
+
+![Actuator and backwash results](../reports/swat/gnn-results-v3-completed-20261119/figures/actuators_and_backwash.png)
+

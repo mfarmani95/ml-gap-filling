@@ -1,0 +1,52 @@
+artifact,purpose,size_bytes,sha256,in_github,retrieval
+runs/S0-seed0/best.pt,checkpoint used for all reported metrics,913946,598d052ce2a685f26c4c8373ca46c21c269893d611f6e56b94231442ec18b159,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/S1-full-seed0/best.pt,checkpoint used for all reported metrics,1020698,5e69884d2e80d5ed9e676739f66b51680ea43277ee66b03715f33fbc8267cab5,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/S1-random-0-seed0/best.pt,checkpoint used for all reported metrics,1767770,fd9a69970c0cc081cae5de47bc4b76dde64b818d6fea598c68b25c0026c80f6e,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/S2-seed0/best.pt,checkpoint used for all reported metrics,1767770,69d41a26a9bda72ebad7167089cc62e5cd16d8693e8795d4b7925e7d164e23ea,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/on-S0-from-offline-seed0/best.pt,checkpoint used for all reported metrics,1122146,8cc6fea7b108319230fd9f2edb1a768b438695425a4ebf3f0cddc2cb8d5d101d,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/on-S0-seed0/best.pt,checkpoint used for all reported metrics,1122146,c44989fb90461fb239ab52cf509104640f68eee87c5c29018bb3fc4a0bd9d806,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/on-S1-full-seed0/best.pt,checkpoint used for all reported metrics,1264482,5dfa2994353834ea568705acb7ec1599c2fb10f79335dfd4123afaf2ec262ef0,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/on-S1-random-0-seed0/best.pt,checkpoint used for all reported metrics,2260578,d1678253dc5977cd6411fed122a34078cea5c8c768cf664310427c2b654e3162,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/on-S2-from-offline-seed0/best.pt,checkpoint used for all reported metrics,2260578,0ff9030d0e0a1d4e1674484163e999c8204f97192d7b29e58c0eb21993d40165,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/on-S2-seed0/best.pt,checkpoint used for all reported metrics,2260578,a51dc7a74f5bb2a3a585452ffbfa11cbaebe68e5a62ef5d9e1fdcde3c1ee8671,False,local only on the training server (/scr/farmani/SWAT); round-1 v1 checkpoints were never pushed
+runs/p5-E0-S4-s1/best.pt,checkpoint used for all reported metrics,2548514,51538c5e75f48027dd9bf7a1bb21bb484f92f2fed4757b44dad64158ccd9d3b0,True,in the repository at this path
+runs/p5-E0-S4-s2/best.pt,checkpoint used for all reported metrics,2548514,046c5f67feea811da4f54644aad1e3d171841a261e6b55c4197172ae4b6f1466,True,in the repository at this path
+runs/p5-E0-S4-s3/best.pt,checkpoint used for all reported metrics,2548514,4076fc6eb17a6046fea2099ef0b053969fc44bfb3c0fa88404f54495734473e1,True,in the repository at this path
+runs/p5-E0-S4-s4/best.pt,checkpoint used for all reported metrics,2548514,e81c90041176a56878c4358c68697e499ba58a3d98948e8e4761fbe18ba8d818,True,in the repository at this path
+runs/p5-E1-S4-mass-s0/best.pt,checkpoint used for all reported metrics,2548514,3b0fb94980380f98eb596181943bb5e01e17b9397e0528777952954416086705,True,in the repository at this path
+runs/p5-E1-S4-mass-s1/best.pt,checkpoint used for all reported metrics,2548514,7a64e29ff39db8a972ac13aa5d86fbd3dc409397417fd3d5e05990d1968bd739,True,in the repository at this path
+runs/p5-E1-S4-mass-s2/best.pt,checkpoint used for all reported metrics,2548514,347b4e194427784280a2a552bdcfbe5d246cdfa782189a91fdcb141108b4abe8,True,in the repository at this path
+runs/p5-E1-S4-mass-s3/best.pt,checkpoint used for all reported metrics,2548514,b56f397089f571ee88d5cce14f60ed10038519bb10eae1c6e2bd89d626f712e0,True,in the repository at this path
+runs/p5-E1-S4-mass-s4/best.pt,checkpoint used for all reported metrics,2548514,1593168bced4410c7f20226637fc06387efc8517881ec357fb09415131494356,True,in the repository at this path
+runs/p5-E2-S4-mass-act-s0/best.pt,checkpoint used for all reported metrics,2548514,a8c1301258540ea5e63c3dbecc885bd408dce784fb86a1d1098245ef84166db3,True,in the repository at this path
+runs/p5-E2-S4-mass-act-s1/best.pt,checkpoint used for all reported metrics,2548514,cf98749fdf1f5a1f4d24e5e3e1784fb4b740d9d855662018ab4e0b591af3958f,True,in the repository at this path
+runs/p5-E2-S4-mass-act-s2/best.pt,checkpoint used for all reported metrics,2548514,ba3c418c2b1ad2fe4e88a7a22e04266d8322818b0e439eb887a6ff2f784b3e79,True,in the repository at this path
+runs/p5-E2-S4-mass-act-s3/best.pt,checkpoint used for all reported metrics,2548514,b280cc25b97596d1efbc25c027f22892a13e1e4371e15719a7b2281259144887,True,in the repository at this path
+runs/p5-E2-S4-mass-act-s4/best.pt,checkpoint used for all reported metrics,2548514,183a43e99a37163cbcddb4fb5d336b96d2da5c09dc48f9e81910ad200fe818db,True,in the repository at this path
+runs/p5-E3-S2B-s1/best.pt,checkpoint used for all reported metrics,2548514,ebf29b3b3e968791a80eaac114d800b8ef4d6e28e5d3199a25e64543aa45a095,True,in the repository at this path
+runs/p5-E3-S2B-s2/best.pt,checkpoint used for all reported metrics,2548514,20697c9905f5451d8eea6d6b15347775ba5f64de7f12812f6c4d94427a3447c3,True,in the repository at this path
+runs/p5-E3-S2B-s3/best.pt,checkpoint used for all reported metrics,2548514,55f4e62dcc919b5a5cf3b10709a74901a06152e69e08a7554e76a8b048da26c0,True,in the repository at this path
+runs/p5-E3-S2B-s4/best.pt,checkpoint used for all reported metrics,2548514,947b6c9bf017141d409be3ff89fac5948d9b13b7eb5cf03cb1a849471d063509,True,in the repository at this path
+runs/p5-E4-S2B-mass-s0/best.pt,checkpoint used for all reported metrics,2548514,93445290a40988c0d26cf940d18a60189cd97f905891dd74acb74af3fa5f7a22,True,in the repository at this path
+runs/p5-E4-S2B-mass-s1/best.pt,checkpoint used for all reported metrics,2548514,e04fab892c76dcf0ec8421f1a54d1408271552fc1201135776fb04b26800f685,True,in the repository at this path
+runs/p5-E4-S2B-mass-s2/best.pt,checkpoint used for all reported metrics,2548514,47ccfacaa5fdbe6fbe75411dc719c68085f1d0a22a0801b6e39fe27ea0a5260f,True,in the repository at this path
+runs/p5-E4-S2B-mass-s3/best.pt,checkpoint used for all reported metrics,2548514,2f8754b991929b62c2e9544afee975f492847044447a97fa5e10bf2906a8e845,True,in the repository at this path
+runs/p5-E4-S2B-mass-s4/best.pt,checkpoint used for all reported metrics,2548514,844fbaca02e3fdd0b9ee9c017281b7cec1cdf106c47357c03034cdd49709edfe,True,in the repository at this path
+runs/v2-off-S0/best.pt,checkpoint used for all reported metrics,1125410,0d97112fe9ff2ddf67eaed4abd2191ed6bf539730653d9c94db37a0893d70c8c,True,in the repository at this path
+runs/v2-off-S1-full/best.pt,checkpoint used for all reported metrics,1267746,d0c7bb3a18f31d60c33aaa2fd2c935e87e2a3c82001318c9d45c556c8ad721b6,True,in the repository at this path
+runs/v2-off-S1-random-0/best.pt,checkpoint used for all reported metrics,2263842,f373c81d816ab8120803621aaaec8d31789db990fad18022d1c0725a3760969c,True,in the repository at this path
+runs/v2-off-S2/best.pt,checkpoint used for all reported metrics,2263842,4bee101a6384b7b5d1663b1c65a731847f118edc71f3f3c4020f85a3733e4de7,True,in the repository at this path
+runs/v2-off-S4/best.pt,checkpoint used for all reported metrics,2548514,cd77ac0a6cf29b4f373fc597a49b34756b7758f1fb1d4c844d6a7512a498742e,True,in the repository at this path
+runs/v2-off-S5/best.pt,checkpoint used for all reported metrics,3402594,64693dd512b5c8ef3730aa42fd76d32d1c86ef28e9af8680de6364ab69a0d408,True,in the repository at this path
+runs/v2-on-R-S2-0/best.pt,checkpoint used for all reported metrics,2263842,3a2768e8a70a5a3e027027612d28e68b80afcdda346ec1ee35f0cce097f50b74,True,in the repository at this path
+runs/v2-on-R-S5-0/best.pt,checkpoint used for all reported metrics,3402594,ed1891200f33c53ddfa562d5bcb4d7f80ce50c69cb58c1df19f2e06b2c5799ef,True,in the repository at this path
+runs/v2-on-S0/best.pt,checkpoint used for all reported metrics,1125410,5c38587c2f3e60eade65e23508f065929d0ae2d78863d5818acde33d311c82cc,True,in the repository at this path
+runs/v2-on-S1-full/best.pt,checkpoint used for all reported metrics,1267746,f4cb27a349b2407235bead8d1cf338e2ae6336b733c77db4fd5ee639113c9fcd,True,in the repository at this path
+runs/v2-on-S1-full-xbw/best.pt,checkpoint used for all reported metrics,1267746,f3a2b3d240103f4e20612ea2657336a3801171ab01535a75aa27f56a2e183e9c,True,in the repository at this path
+runs/v2-on-S1-random-0/best.pt,checkpoint used for all reported metrics,2263842,2b08ce66fca7e0de3a4a27164dae80ece18b44b40fb3a1dad78dba1baf024a82,True,in the repository at this path
+runs/v2-on-S2/best.pt,checkpoint used for all reported metrics,2263842,41c0045e40bb6b42f06bf2c547cbbc9075ef653bf774f45b2bc5dd04f5f340b3,True,in the repository at this path
+runs/v2-on-S2-from-offline/best.pt,checkpoint used for all reported metrics,2263842,5d7762e8f24dae41073650c3b78fe68a5c1c612966f04443d5d72e9c6a2ec3d9,True,in the repository at this path
+runs/v2-on-S2B/best.pt,checkpoint used for all reported metrics,2548514,e8803c67ec1f45612cf5fd546aa47524f3dcfaaf95a5642b74ab7c77caa79706,True,in the repository at this path
+runs/v2-on-S2bw/best.pt,checkpoint used for all reported metrics,2548514,a2ac54bf8aad6e4d8ac1ec96674456112a41d5855c1b35c5f1b1b01329c5a550,True,in the repository at this path
+runs/v2-on-S4/best.pt,checkpoint used for all reported metrics,2548514,31aa59b50c1f107c4a5cef5c55646aff4a065d047363bc8b4708ecaf88b7b26b,True,in the repository at this path
+runs/v2-on-S5/best.pt,checkpoint used for all reported metrics,3402594,6b297310581680c63c687b6d3911b5a6b9a1932ce9a5d94b19712bf39087addd,True,in the repository at this path

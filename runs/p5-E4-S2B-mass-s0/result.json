@@ -1,0 +1,43 @@
+{
+  "name": "p5-E4-S2B-mass-s0",
+  "graph": "S2B",
+  "relations": [
+    "group_membership",
+    "group_membership_rev",
+    "statistical_dynamic",
+    "statistical_dynamic_rev",
+    "statistical_state_level",
+    "statistical_state_level_rev",
+    "statistical_storage",
+    "statistical_storage_rev",
+    "statistical_switch_response",
+    "statistical_switch_response_rev"
+  ],
+  "parameters": 599890,
+  "edges_per_relation": {
+    "group_membership": 5,
+    "group_membership_rev": 5,
+    "statistical_dynamic": 51,
+    "statistical_dynamic_rev": 51,
+    "statistical_state_level": 16,
+    "statistical_state_level_rev": 16,
+    "statistical_storage": 25,
+    "statistical_storage_rev": 25,
+    "statistical_switch_response": 47,
+    "statistical_switch_response_rev": 47
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "edges_sha1": "677ad0427bc6c25799cd9ae7d28728b53f674357",
+  "torch": "2.5.1+cu124",
+  "code": {
+    "commit": "11bf4cb0b4ccd5129c5a0e54f2c5c4f76390cf3a",
+    "dirty": false
+  },
+  "physics_config_sha1": "aa8b659ab6fc8862285d245ade883e710c164bda",
+  "best_step": 36000,
+  "val_overall_mae": 0.10905167804983894,
+  "train_minutes": 686.1
+}

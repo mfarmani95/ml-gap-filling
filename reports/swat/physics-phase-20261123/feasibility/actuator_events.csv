@@ -1,0 +1,12 @@
+relation,state,on_fraction,on_events,off_events,transition_types,median_transit_s
+MV101->FIT101,MV101 open,0.7166898148148149,72.0,73.0,,
+MV101->FIT101,member MV101,,,,"{""2->0"": 73, ""0->1"": 73, ""1->0"": 72, ""0->2"": 72}",8.0
+AG_transfer->FIT201,P101 on and MV201 open,0.7400363756613757,73.0,74.0,,
+AG_transfer->FIT201,member P101,,,,"{""2->1"": 74, ""1->2"": 73}",0.0
+AG_transfer->FIT201,member MV201,,,,"{""2->0"": 74, ""0->1"": 74, ""1->0"": 73, ""0->2"": 73}",7.0
+P302->FIT301,P302 on (MV302 closing does not stop the flow),0.8214021164021164,147.0,147.0,,
+P302->FIT301,member P302,,,,"{""2->1"": 147, ""1->2"": 147}",0.0
+AG_backwash->FIT601,"P602 on (MV301, MV303 co-switch)",0.007523148148148148,74.0,74.0,,
+AG_backwash->FIT601,member P602,,,,"{""1->2"": 74, ""2->1"": 74}",0.0
+AG_backwash->FIT601,member MV301,,,,"{""1->0"": 74, ""0->2"": 74, ""2->0"": 74, ""0->1"": 74}",7.0
+AG_backwash->FIT601,member MV303,,,,"{""1->0"": 74, ""0->2"": 74, ""2->0"": 74, ""0->1"": 74}",9.0

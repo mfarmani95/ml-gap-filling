@@ -1,0 +1,63 @@
+figure,package_path,origin,group
+fig1_startup_artefact,08_figures/topology_figures/edge_analysis/fig1_startup_artefact.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+fig2_storage_relation,08_figures/topology_figures/edge_analysis/fig2_storage_relation.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+fig3_selection_map,08_figures/topology_figures/edge_analysis/fig3_selection_map.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+fig4_actuator_groups,08_figures/topology_figures/edge_analysis/fig4_actuator_groups.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+fig5_coverage,08_figures/topology_figures/edge_analysis/fig5_coverage.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+fig6_not_replicated,08_figures/topology_figures/edge_analysis/fig6_not_replicated.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+fig7_threshold_sensitivity,08_figures/topology_figures/edge_analysis/fig7_threshold_sensitivity.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+fig8_s2_graph,08_figures/topology_figures/edge_analysis/fig8_s2_graph.[png|pdf|svg],reports/swat/edge-analysis-2015-train/figures,edge evidence (v3 analysis)
+a1_null_vs_strength,08_figures/topology_figures/edge_audit/a1_null_vs_strength.[png|pdf|svg],reports/swat/edge-audit-2015-train/figures,edge audit
+a2_strength_vs_gain,08_figures/topology_figures/edge_audit/a2_strength_vs_gain.[png|pdf|svg],reports/swat/edge-audit-2015-train/figures,edge audit
+a3_set_gain_900,08_figures/topology_figures/edge_audit/a3_set_gain_900.[png|pdf|svg],reports/swat/edge-audit-2015-train/figures,edge audit
+g1_s4_graph,08_figures/topology_figures/s4_s5_graphs/g1_s4_graph.[png|pdf|svg],reports/swat/graph-s4-physical/figures,S4/S5 graphs
+g2_s5_graph,08_figures/topology_figures/s4_s5_graphs/g2_s5_graph.[png|pdf|svg],reports/swat/graph-s4-physical/figures,S4/S5 graphs
+g3_stage_connectivity_degree,08_figures/topology_figures/s4_s5_graphs/g3_stage_connectivity_degree.[png|pdf|svg],reports/swat/graph-s4-physical/figures,S4/S5 graphs
+g4_target_coverage,08_figures/topology_figures/s4_s5_graphs/g4_target_coverage.[png|pdf|svg],reports/swat/graph-s4-physical/figures,S4/S5 graphs
+p_offline_single_sensor_val,08_figures/supplementary_figures/rounds_1_2_original/p_offline_single_sensor_val.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_offline_single_sensor_val_v2,08_figures/supplementary_figures/rounds_1_2_original/p_offline_single_sensor_val_v2.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_single_sensor_val,08_figures/supplementary_figures/rounds_1_2_original/p_online_single_sensor_val.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_single_sensor_val_v2,08_figures/supplementary_figures/rounds_1_2_original/p_online_single_sensor_val_v2.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage1_outage_val,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage1_outage_val.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage1_outage_val_v2,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage1_outage_val_v2.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage3_outage_val,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage3_outage_val.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage3_outage_val_v2,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage3_outage_val_v2.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage4_outage_val,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage4_outage_val.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage4_outage_val_v2,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage4_outage_val_v2.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage5_outage_val,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage5_outage_val.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+p_online_stage5_outage_val_v2,08_figures/supplementary_figures/rounds_1_2_original/p_online_stage5_outage_val_v2.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r1_training_curves,08_figures/supplementary_figures/rounds_1_2_original/r1_training_curves.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r2_gap_scenarios,08_figures/supplementary_figures/rounds_1_2_original/r2_gap_scenarios.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r3_graph_scenarios,08_figures/supplementary_figures/rounds_1_2_original/r3_graph_scenarios.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r4_summary,08_figures/supplementary_figures/rounds_1_2_original/r4_summary.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r5_gap_length,08_figures/supplementary_figures/rounds_1_2_original/r5_gap_length.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r6_channel_types,08_figures/supplementary_figures/rounds_1_2_original/r6_channel_types.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r7_sensor_heatmap,08_figures/supplementary_figures/rounds_1_2_original/r7_sensor_heatmap.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+r8_interval_coverage,08_figures/supplementary_figures/rounds_1_2_original/r8_interval_coverage.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v2_1_training_curves,08_figures/supplementary_figures/rounds_1_2_original/v2_1_training_curves.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v2_4_summary,08_figures/supplementary_figures/rounds_1_2_original/v2_4_summary.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v2_5_gap_length,08_figures/supplementary_figures/rounds_1_2_original/v2_5_gap_length.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v2_6_channel_types,08_figures/supplementary_figures/rounds_1_2_original/v2_6_channel_types.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v2_7_sensor_heatmap,08_figures/supplementary_figures/rounds_1_2_original/v2_7_sensor_heatmap.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v2_8_interval_coverage,08_figures/supplementary_figures/rounds_1_2_original/v2_8_interval_coverage.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v2_9_v1_vs_v2,08_figures/supplementary_figures/rounds_1_2_original/v2_9_v1_vs_v2.[png|pdf|svg],reports/swat/gnn-results/figures,"round 1-2 figures (eval v2, single seed)"
+v3_channel_heatmap,08_figures/supplementary_figures/graph_phase_v3_18nov/v3_channel_heatmap.[png|pdf|svg],reports/swat/gnn-results-v3/figures,18 Nov partial v3 figures (superseded)
+v3_primary_endpoint,08_figures/supplementary_figures/graph_phase_v3_18nov/v3_primary_endpoint.[png|pdf|svg],reports/swat/gnn-results-v3/figures,18 Nov partial v3 figures (superseded)
+actuators_and_backwash,08_figures/supplementary_figures/graph_phase_v3_19nov/actuators_and_backwash.[png|pdf|svg],reports/swat/gnn-results-v3-completed-20261119/figures,19 Nov completed graph phase
+gap_scenarios,08_figures/supplementary_figures/graph_phase_v3_19nov/gap_scenarios.[png|pdf|svg],reports/swat/gnn-results-v3-completed-20261119/figures,19 Nov completed graph phase
+v3_channel_heatmap,08_figures/supplementary_figures/graph_phase_v3_19nov/v3_channel_heatmap.[png|pdf|svg],reports/swat/gnn-results-v3-completed-20261119/figures,19 Nov completed graph phase
+v3_primary_endpoint,08_figures/supplementary_figures/graph_phase_v3_19nov/v3_primary_endpoint.[png|pdf|svg],reports/swat/gnn-results-v3-completed-20261119/figures,19 Nov completed graph phase
+f1_tank_balance_scatter,08_figures/physics_figures/feasibility/f1_tank_balance_scatter.[png|pdf|svg],reports/swat/physics-phase-20261123/feasibility/figures,physics feasibility
+f2_tank_residuals,08_figures/physics_figures/feasibility/f2_tank_residuals.[png|pdf|svg],reports/swat/physics-phase-20261123/feasibility/figures,physics feasibility
+f3_tank_lag_scan,08_figures/physics_figures/feasibility/f3_tank_lag_scan.[png|pdf|svg],reports/swat/physics-phase-20261123/feasibility/figures,physics feasibility
+f4_actuator_step_responses,08_figures/physics_figures/feasibility/f4_actuator_step_responses.[png|pdf|svg],reports/swat/physics-phase-20261123/feasibility/figures,physics feasibility
+f5_tank_residual_by_mode,08_figures/physics_figures/feasibility/f5_tank_residual_by_mode.[png|pdf|svg],reports/swat/physics-phase-20261123/feasibility/figures,physics feasibility
+D6_channels_difficult,08_figures/physics_figures/five_seed_original/D6_channels_difficult.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+D6_channels_median,08_figures/physics_figures/five_seed_original/D6_channels_median.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+F1_model_comparison,08_figures/physics_figures/five_seed_original/F1_model_comparison.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+F2_paired_effects,08_figures/physics_figures/five_seed_original/F2_paired_effects.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+F3_consistency_vs_accuracy,08_figures/physics_figures/five_seed_original/F3_consistency_vs_accuracy.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+F4_tank_levels_difficult,08_figures/physics_figures/five_seed_original/F4_tank_levels_difficult.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+F4_tank_levels_median,08_figures/physics_figures/five_seed_original/F4_tank_levels_median.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+F5_channel_effects,08_figures/physics_figures/five_seed_original/F5_channel_effects.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase
+F6_actuator_availability,08_figures/physics_figures/five_seed_original/F6_actuator_availability.[png|pdf|svg],reports/swat/physics-phase-20261123/figures,five-seed physics figures as generated in the phase

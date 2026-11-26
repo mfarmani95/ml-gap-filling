@@ -1,0 +1,67 @@
+{
+  "scenario": "S2",
+  "tiers": [
+    "A",
+    "C"
+  ],
+  "nodes": 53,
+  "groups": {
+    "AG_transfer": [
+      "MV201",
+      "P101",
+      "P203"
+    ],
+    "AG_backwash": [
+      "MV301",
+      "P602"
+    ]
+  },
+  "evidence_edges": 44,
+  "membership_edges": 5,
+  "messages_including_reverse": 98,
+  "relations": {
+    "group_membership": 0,
+    "statistical_dynamic": 1,
+    "statistical_state_level": 2,
+    "statistical_storage": 3
+  },
+  "targets_without_neighbours": [
+    "AIT201",
+    "AIT504",
+    "FIT502",
+    "FIT503",
+    "FIT601",
+    "PIT502"
+  ],
+  "nodes_without_neighbours": [
+    "AG_backwash",
+    "AIT201",
+    "AIT401",
+    "AIT504",
+    "FIT502",
+    "FIT503",
+    "FIT504",
+    "FIT601",
+    "MV301",
+    "MV303",
+    "MV304",
+    "P102",
+    "P201",
+    "P202",
+    "P204",
+    "P206",
+    "P301",
+    "P302",
+    "P401",
+    "P402",
+    "P403",
+    "P404",
+    "P501",
+    "P502",
+    "P601",
+    "P602",
+    "P603",
+    "PIT502",
+    "UV401"
+  ]
+}

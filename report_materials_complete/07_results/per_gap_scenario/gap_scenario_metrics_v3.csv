@@ -1,0 +1,721 @@
+experiment,run_folder,seed,mode,value,metric,gap_scenario
+baseline-linear,baseline_linear,,offline,0.2946897264759681,nrmse,block300
+baseline-locf,baseline_locf,,offline,0.40923228711364684,nrmse,block300
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.40923228711364684,nrmse,block300
+baseline-mean,baseline_mean,,online (causal),1.3653493743069929,nrmse,block300
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.16949879856651381,nrmse,block300
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.17616552171734917,nrmse,block300
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.17278638906498486,nrmse,block300
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.16911174456544686,nrmse,block300
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.16312588351780888,nrmse,block300
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.1652192704935008,nrmse,block300
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.16785615256363356,nrmse,block300
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.16526794879596818,nrmse,block300
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.16305302234278188,nrmse,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.16295745293091385,nrmse,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.16981742819563464,nrmse,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.17101662459829328,nrmse,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.16382402210504396,nrmse,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.1662920859171118,nrmse,block300
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.16217874955560058,nrmse,block300
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.1632606398063039,nrmse,block300
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.16697671106396536,nrmse,block300
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.1696939719120169,nrmse,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.15717822909842089,nrmse,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.16228941015010276,nrmse,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.1740008207516157,nrmse,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.1632509203930281,nrmse,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.15919894846253219,nrmse,block300
+v2-off-S0,v2-off-S0,0.0,offline,0.26578698947035123,nrmse,block300
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.17393836835402393,nrmse,block300
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.2213194512005259,nrmse,block300
+v2-off-S2,v2-off-S2,0.0,offline,0.21340579696361842,nrmse,block300
+v2-off-S4,v2-off-S4,0.0,offline,0.14487886266768008,nrmse,block300
+v2-off-S5,v2-off-S5,0.0,offline,0.1398505716833571,nrmse,block300
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.264086262092283,nrmse,block300
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.23868877386236884,nrmse,block300
+v2-on-S0,v2-on-S0,0.0,online (causal),0.348080441163974,nrmse,block300
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.19409409800965535,nrmse,block300
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.19624064610351216,nrmse,block300
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.2496912282608241,nrmse,block300
+v2-on-S2,v2-on-S2,0.0,online (causal),0.24500366380208463,nrmse,block300
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.24755856768043435,nrmse,block300
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.15782413795725167,nrmse,block300
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.19916455959704343,nrmse,block300
+v2-on-S4,v2-on-S4,0.0,online (causal),0.16391467598883433,nrmse,block300
+v2-on-S5,v2-on-S5,0.0,online (causal),0.17934644075227033,nrmse,block300
+baseline-linear,baseline_linear,,offline,0.19460326382774223,nrmse,block60
+baseline-locf,baseline_locf,,offline,0.27406638351778717,nrmse,block60
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.27406638351778717,nrmse,block60
+baseline-mean,baseline_mean,,online (causal),1.3600349910306402,nrmse,block60
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.14342375020433723,nrmse,block60
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.14775671085254766,nrmse,block60
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.14430778825813076,nrmse,block60
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.14153690804133992,nrmse,block60
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.13986689883203204,nrmse,block60
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.1379048840382319,nrmse,block60
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.14328136313211215,nrmse,block60
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.14060720579161712,nrmse,block60
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.14008444241161233,nrmse,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.13827051976733146,nrmse,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.1419477804877661,nrmse,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.14255665305115814,nrmse,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.13762375649291142,nrmse,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.13892245408626525,nrmse,block60
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.13845685871947944,nrmse,block60
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.13920119736465764,nrmse,block60
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.14310577344584,nrmse,block60
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.1404171063034913,nrmse,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.14044882665497602,nrmse,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.13739241094163804,nrmse,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.14463338032303405,nrmse,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.14043532459346794,nrmse,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.13912549888192247,nrmse,block60
+v2-off-S0,v2-off-S0,0.0,offline,0.17711039364134215,nrmse,block60
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.1387057039790873,nrmse,block60
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.1673572327699638,nrmse,block60
+v2-off-S2,v2-off-S2,0.0,offline,0.17446871400243938,nrmse,block60
+v2-off-S4,v2-off-S4,0.0,offline,0.12511787842949337,nrmse,block60
+v2-off-S5,v2-off-S5,0.0,offline,0.12181910712129523,nrmse,block60
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.18465796462022369,nrmse,block60
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.17180798429020208,nrmse,block60
+v2-on-S0,v2-on-S0,0.0,online (causal),0.21836554464569366,nrmse,block60
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.15071692387267457,nrmse,block60
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.1503173020607398,nrmse,block60
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.1674180826705634,nrmse,block60
+v2-on-S2,v2-on-S2,0.0,online (causal),0.1709910493688348,nrmse,block60
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.17594322784362304,nrmse,block60
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.14277999489309565,nrmse,block60
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.14924980086137496,nrmse,block60
+v2-on-S4,v2-on-S4,0.0,online (causal),0.13828166832267333,nrmse,block60
+v2-on-S5,v2-on-S5,0.0,online (causal),0.15014221951896162,nrmse,block60
+baseline-linear,baseline_linear,,offline,0.43069796997311355,nrmse,block900
+baseline-locf,baseline_locf,,offline,0.6074930721917322,nrmse,block900
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.6074930721917322,nrmse,block900
+baseline-mean,baseline_mean,,online (causal),1.3590118082134517,nrmse,block900
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.22427177720979544,nrmse,block900
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.2259684850430725,nrmse,block900
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.22200124585482486,nrmse,block900
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.21824146202357939,nrmse,block900
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.2085685951030698,nrmse,block900
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.2068900516560916,nrmse,block900
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.2128057408770548,nrmse,block900
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.2098323672446678,nrmse,block900
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.21368431403729796,nrmse,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.21123189583619792,nrmse,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.2163984789525648,nrmse,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.2235636028972234,nrmse,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.20838423513466556,nrmse,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.20859246208780852,nrmse,block900
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.206870652722203,nrmse,block900
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.21043216696607223,nrmse,block900
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.2215652466661618,nrmse,block900
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.22100020134397289,nrmse,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.20320794565703468,nrmse,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.20644794448219378,nrmse,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.22597214964560255,nrmse,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.2085640445493734,nrmse,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.20998634071805092,nrmse,block900
+v2-off-S0,v2-off-S0,0.0,offline,0.37643927489003237,nrmse,block900
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.27106239055702896,nrmse,block900
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.30024041834244575,nrmse,block900
+v2-off-S2,v2-off-S2,0.0,offline,0.2625291196527032,nrmse,block900
+v2-off-S4,v2-off-S4,0.0,offline,0.20107662635091156,nrmse,block900
+v2-off-S5,v2-off-S5,0.0,offline,0.1992542106347164,nrmse,block900
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.3094881810945592,nrmse,block900
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.30100085478598454,nrmse,block900
+v2-on-S0,v2-on-S0,0.0,online (causal),0.46520437096952927,nrmse,block900
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.2505771896292898,nrmse,block900
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.26620532931656127,nrmse,block900
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.2957703321983842,nrmse,block900
+v2-on-S2,v2-on-S2,0.0,online (causal),0.29112790960226953,nrmse,block900
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.2845424272029015,nrmse,block900
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.20216679132256624,nrmse,block900
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.258133209491163,nrmse,block900
+v2-on-S4,v2-on-S4,0.0,online (causal),0.211880681597056,nrmse,block900
+v2-on-S5,v2-on-S5,0.0,online (causal),0.23248584857569518,nrmse,block900
+baseline-linear,baseline_linear,,offline,0.42481480442953923,nrmse,block900_even
+baseline-locf,baseline_locf,,offline,0.5948750127876149,nrmse,block900_even
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.5948750127876149,nrmse,block900_even
+baseline-mean,baseline_mean,,online (causal),1.355877280929084,nrmse,block900_even
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.22238215078431167,nrmse,block900_even
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.22534998615411225,nrmse,block900_even
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.22253844322273827,nrmse,block900_even
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.21726653122489226,nrmse,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.20969405664499383,nrmse,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.20458715425710072,nrmse,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.2130012326201545,nrmse,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.2094392847620141,nrmse,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.21382494585471495,nrmse,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.2121130064862335,nrmse,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.21635147983662503,nrmse,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.2229388312778956,nrmse,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.2093588632043611,nrmse,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.20956551877394494,nrmse,block900_even
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.20693866260841268,nrmse,block900_even
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.21064959208723016,nrmse,block900_even
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.22202636552172236,nrmse,block900_even
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.21791448429848992,nrmse,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.20320501030048116,nrmse,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.2057432842215871,nrmse,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.2257711334070333,nrmse,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.20545434650728844,nrmse,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.20950368956120477,nrmse,block900_even
+v2-off-S0,v2-off-S0,0.0,offline,0.3757717115369908,nrmse,block900_even
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.27490441834894835,nrmse,block900_even
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.302811586311979,nrmse,block900_even
+v2-off-S2,v2-off-S2,0.0,offline,0.2625021219803988,nrmse,block900_even
+v2-off-S4,v2-off-S4,0.0,offline,0.20205051662441598,nrmse,block900_even
+v2-off-S5,v2-off-S5,0.0,offline,0.20316508052764626,nrmse,block900_even
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.30993315136725313,nrmse,block900_even
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.3003494804145111,nrmse,block900_even
+v2-on-S0,v2-on-S0,0.0,online (causal),0.4584917458848401,nrmse,block900_even
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.2490853404399875,nrmse,block900_even
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.2647426253234939,nrmse,block900_even
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.29505746127058,nrmse,block900_even
+v2-on-S2,v2-on-S2,0.0,online (causal),0.2871094446473721,nrmse,block900_even
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.2841768580032696,nrmse,block900_even
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.20299315417036223,nrmse,block900_even
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.2590263873489065,nrmse,block900_even
+v2-on-S4,v2-on-S4,0.0,online (causal),0.2117709173389607,nrmse,block900_even
+v2-on-S5,v2-on-S5,0.0,online (causal),0.2328619599817224,nrmse,block900_even
+baseline-linear,baseline_linear,,offline,0.42481480442953923,nrmse,block900_noact
+baseline-locf,baseline_locf,,offline,0.5948750127876149,nrmse,block900_noact
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.5948750127876149,nrmse,block900_noact
+baseline-mean,baseline_mean,,online (causal),1.355877280929084,nrmse,block900_noact
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.46285285264075066,nrmse,block900_noact
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.5068969761332438,nrmse,block900_noact
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.4122419350598771,nrmse,block900_noact
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.4163471923761556,nrmse,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.39358372784914125,nrmse,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.40112979215939293,nrmse,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.43926184890249903,nrmse,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.4079651824525296,nrmse,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.38469039203269717,nrmse,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.4051325649950659,nrmse,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.45259367324000105,nrmse,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.4663636790318013,nrmse,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.39469203810895126,nrmse,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.4186597433481534,nrmse,block900_noact
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.5547060045529986,nrmse,block900_noact
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.5151953088829268,nrmse,block900_noact
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.45843122983082985,nrmse,block900_noact
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.40654535895953936,nrmse,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.4048183973379681,nrmse,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.4140833173588668,nrmse,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.4704009698955516,nrmse,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.378124164299298,nrmse,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.4062428377266607,nrmse,block900_noact
+v2-off-S0,v2-off-S0,0.0,offline,0.3757717115369908,nrmse,block900_noact
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.3652291997632037,nrmse,block900_noact
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.36382779344748867,nrmse,block900_noact
+v2-off-S2,v2-off-S2,0.0,offline,0.3624183973243215,nrmse,block900_noact
+v2-off-S4,v2-off-S4,0.0,offline,0.3995322149447949,nrmse,block900_noact
+v2-off-S5,v2-off-S5,0.0,offline,0.3690146674943869,nrmse,block900_noact
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.3373588606994888,nrmse,block900_noact
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.3924560773193299,nrmse,block900_noact
+v2-on-S0,v2-on-S0,0.0,online (causal),0.4584917458848401,nrmse,block900_noact
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.3671584968658827,nrmse,block900_noact
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.40663694492475705,nrmse,block900_noact
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.41792645861945227,nrmse,block900_noact
+v2-on-S2,v2-on-S2,0.0,online (causal),0.3463437050971507,nrmse,block900_noact
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.38677686350421875,nrmse,block900_noact
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.3764480602881224,nrmse,block900_noact
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.38834412553897935,nrmse,block900_noact
+v2-on-S4,v2-on-S4,0.0,online (causal),0.42568227015222393,nrmse,block900_noact
+v2-on-S5,v2-on-S5,0.0,online (causal),0.4112755633197482,nrmse,block900_noact
+baseline-linear,baseline_linear,,offline,0.03615958971997863,nrmse,point
+baseline-locf,baseline_locf,,offline,0.06482549437386463,nrmse,point
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.0793347552279647,nrmse,point
+baseline-mean,baseline_mean,,online (causal),1.3599724880927482,nrmse,point
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.06318881491848152,nrmse,point
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.06357866948894401,nrmse,point
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.0626462533953034,nrmse,point
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.06329962549791504,nrmse,point
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.06412336419547475,nrmse,point
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.06261340710966157,nrmse,point
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.0641175151381105,nrmse,point
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.06439772265065603,nrmse,point
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.063081947224084,nrmse,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.06364288066616985,nrmse,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.06272406518689855,nrmse,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.06371776706447185,nrmse,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.06291537693454981,nrmse,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.063595063484209,nrmse,point
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.061302538901830114,nrmse,point
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.06200037647456078,nrmse,point
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.06190984234832849,nrmse,point
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.06359425191609547,nrmse,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.06219770622445214,nrmse,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.06165794939388586,nrmse,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.0615004372876923,nrmse,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.06163420301207236,nrmse,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.06426670372132022,nrmse,point
+v2-off-S0,v2-off-S0,0.0,offline,0.03606054006753127,nrmse,point
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.038386448650144775,nrmse,point
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.03870991139076198,nrmse,point
+v2-off-S2,v2-off-S2,0.0,offline,0.03726480433292949,nrmse,point
+v2-off-S4,v2-off-S4,0.0,offline,0.03721945369674506,nrmse,point
+v2-off-S5,v2-off-S5,0.0,offline,0.03624981575748682,nrmse,point
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.06781901168204356,nrmse,point
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.06918061439791666,nrmse,point
+v2-on-S0,v2-on-S0,0.0,online (causal),0.07127764391758669,nrmse,point
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.06770958775982767,nrmse,point
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.06918894318953571,nrmse,point
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.06745359355312024,nrmse,point
+v2-on-S2,v2-on-S2,0.0,online (causal),0.06581473799694695,nrmse,point
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.06381968832968471,nrmse,point
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.06165924744114985,nrmse,point
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.06202900311924863,nrmse,point
+v2-on-S4,v2-on-S4,0.0,online (causal),0.063828944035193,nrmse,point
+v2-on-S5,v2-on-S5,0.0,online (causal),0.06084276234840243,nrmse,point
+baseline-linear,baseline_linear,,offline,0.28981868113116876,nrmse,stage300
+baseline-locf,baseline_locf,,offline,0.40883575742862194,nrmse,stage300
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.40883575742862194,nrmse,stage300
+baseline-mean,baseline_mean,,online (causal),1.3523915929380506,nrmse,stage300
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.20306223435591383,nrmse,stage300
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.20711514122388913,nrmse,stage300
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.19772525693166051,nrmse,stage300
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.19916352123798867,nrmse,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.2032491471793227,nrmse,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.19394500365882292,nrmse,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.1951321961412876,nrmse,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.2052304255227242,nrmse,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.19720725278696175,nrmse,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.19969530505652558,nrmse,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.200268016355416,nrmse,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.19709780644871575,nrmse,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.2037709287066086,nrmse,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.19911220160944174,nrmse,stage300
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.21847071751107333,nrmse,stage300
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.21446333688786923,nrmse,stage300
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.21672817347904968,nrmse,stage300
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.21139800599820713,nrmse,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.21306720806672266,nrmse,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.2036608869012926,nrmse,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.21879090105194926,nrmse,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.20956780582585557,nrmse,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.20037358636305133,nrmse,stage300
+v2-off-S0,v2-off-S0,0.0,offline,0.25305518668720284,nrmse,stage300
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.19429480301504537,nrmse,stage300
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.24645238468388453,nrmse,stage300
+v2-off-S2,v2-off-S2,0.0,offline,0.23054704915558588,nrmse,stage300
+v2-off-S4,v2-off-S4,0.0,offline,0.1772318028539454,nrmse,stage300
+v2-off-S5,v2-off-S5,0.0,offline,0.17369415422726336,nrmse,stage300
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.26395940347942204,nrmse,stage300
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.24753244690636023,nrmse,stage300
+v2-on-S0,v2-on-S0,0.0,online (causal),0.33794299053984683,nrmse,stage300
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.2146525700029937,nrmse,stage300
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.21623559840410844,nrmse,stage300
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.2612238543317172,nrmse,stage300
+v2-on-S2,v2-on-S2,0.0,online (causal),0.25624548018819926,nrmse,stage300
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.2705615935855324,nrmse,stage300
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.20518881313551804,nrmse,stage300
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.22673631365319832,nrmse,stage300
+v2-on-S4,v2-on-S4,0.0,online (causal),0.2025869215565994,nrmse,stage300
+v2-on-S5,v2-on-S5,0.0,online (causal),0.21360448555786948,nrmse,stage300
+baseline-linear,baseline_linear,,offline,0.4343598583655095,nrmse,stage900
+baseline-locf,baseline_locf,,offline,0.6232700253747558,nrmse,stage900
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.6232700253747558,nrmse,stage900
+baseline-mean,baseline_mean,,online (causal),1.3594291122177757,nrmse,stage900
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.2694336565057526,nrmse,stage900
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.2794398653415949,nrmse,stage900
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.27526133886375975,nrmse,stage900
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.26503090443459937,nrmse,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.2748945990739996,nrmse,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.2513638386196018,nrmse,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.26497616407683283,nrmse,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.2761284742842722,nrmse,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.2708619643125019,nrmse,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.27622968741104226,nrmse,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.2617301045816086,nrmse,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.27857801354893885,nrmse,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.27441685399027216,nrmse,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.26426232561647306,nrmse,stage900
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.28184729013063536,nrmse,stage900
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.28341979548210955,nrmse,stage900
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.29274518706598357,nrmse,stage900
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.28619678463252535,nrmse,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.2853367202237894,nrmse,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.2699557763346722,nrmse,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.29611380237212787,nrmse,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.2804735739234267,nrmse,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.27349986246309965,nrmse,stage900
+v2-off-S0,v2-off-S0,0.0,offline,0.3764132898230135,nrmse,stage900
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.29396022470665195,nrmse,stage900
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.35688243516004275,nrmse,stage900
+v2-off-S2,v2-off-S2,0.0,offline,0.3199557895542057,nrmse,stage900
+v2-off-S4,v2-off-S4,0.0,offline,0.2623571542180917,nrmse,stage900
+v2-off-S5,v2-off-S5,0.0,offline,0.24755475036201988,nrmse,stage900
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.33154158090378294,nrmse,stage900
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.32779183071117446,nrmse,stage900
+v2-on-S0,v2-on-S0,0.0,online (causal),0.4669373736876935,nrmse,stage900
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.28966223858550766,nrmse,stage900
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.29899358699698025,nrmse,stage900
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.3452965847187323,nrmse,stage900
+v2-on-S2,v2-on-S2,0.0,online (causal),0.33180133998489103,nrmse,stage900
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.3472554110774166,nrmse,stage900
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.27976584078744926,nrmse,stage900
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.30289372311085844,nrmse,stage900
+v2-on-S4,v2-on-S4,0.0,online (causal),0.27903789761258685,nrmse,stage900
+v2-on-S5,v2-on-S5,0.0,online (causal),0.2855796511411733,nrmse,stage900
+baseline-linear,baseline_linear,,offline,0.14524137512329555,nmae,block300
+baseline-locf,baseline_locf,,offline,0.19902681823036641,nmae,block300
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.19902681823036641,nmae,block300
+baseline-mean,baseline_mean,,online (causal),1.2040566618231776,nmae,block300
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.11157079812456303,nmae,block300
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.11623188586201556,nmae,block300
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.1127225069712623,nmae,block300
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.11123893270898107,nmae,block300
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.11065388759005913,nmae,block300
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.10684444537291496,nmae,block300
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.11238634224110837,nmae,block300
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.10908312534817596,nmae,block300
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.1088515829151988,nmae,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.107755666283434,nmae,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.11002474343477227,nmae,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.11440630210447757,nmae,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.10824236772061459,nmae,block300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.10958987301473835,nmae,block300
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.10505902886820558,nmae,block300
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.10592818321770828,nmae,block300
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.10894253764694818,nmae,block300
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.10924479090241794,nmae,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.10598096444634784,nmae,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.10347661366863674,nmae,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.11123620385184985,nmae,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.1050808156919607,nmae,block300
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.10468683614379119,nmae,block300
+v2-off-S0,v2-off-S0,0.0,offline,0.13496657230588907,nmae,block300
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.10601101915350704,nmae,block300
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.116937935739946,nmae,block300
+v2-off-S2,v2-off-S2,0.0,offline,0.11412323640687215,nmae,block300
+v2-off-S4,v2-off-S4,0.0,offline,0.09651227237366165,nmae,block300
+v2-off-S5,v2-off-S5,0.0,offline,0.09286045133686793,nmae,block300
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.13701106258081092,nmae,block300
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.13067346852179354,nmae,block300
+v2-on-S0,v2-on-S0,0.0,online (causal),0.1886396191626822,nmae,block300
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.1175457670804244,nmae,block300
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.11520276598990051,nmae,block300
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.12973662477828735,nmae,block300
+v2-on-S2,v2-on-S2,0.0,online (causal),0.1282615373042334,nmae,block300
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.1333320607397368,nmae,block300
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.10429707105977414,nmae,block300
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.123327587899152,nmae,block300
+v2-on-S4,v2-on-S4,0.0,online (causal),0.10867500981620334,nmae,block300
+v2-on-S5,v2-on-S5,0.0,online (causal),0.1156034851982679,nmae,block300
+baseline-linear,baseline_linear,,offline,0.1005965874489227,nmae,block60
+baseline-locf,baseline_locf,,offline,0.12950058170207965,nmae,block60
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.12950058170207965,nmae,block60
+baseline-mean,baseline_mean,,online (causal),1.2067755033810992,nmae,block60
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.09490068206867189,nmae,block60
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.09724477024320201,nmae,block60
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.0970501814097692,nmae,block60
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.0938632855074252,nmae,block60
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.09554994259516046,nmae,block60
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.09214540612428727,nmae,block60
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.09522078932726155,nmae,block60
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.0944205755140274,nmae,block60
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.09387727323618882,nmae,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.09322803929879021,nmae,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.09351128342651173,nmae,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.09572328394621119,nmae,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.09288847980054495,nmae,block60
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.09348299876710069,nmae,block60
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.09184341648585484,nmae,block60
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.09184682580534102,nmae,block60
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.09327878593575603,nmae,block60
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.09324050167462511,nmae,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.09368715293148167,nmae,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.09006453876468873,nmae,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.09541760773260897,nmae,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.0915200854754172,nmae,block60
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.09123936504925462,nmae,block60
+v2-off-S0,v2-off-S0,0.0,offline,0.0947256257279953,nmae,block60
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.09017044876421497,nmae,block60
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.09334278303618855,nmae,block60
+v2-off-S2,v2-off-S2,0.0,offline,0.09696445528110006,nmae,block60
+v2-off-S4,v2-off-S4,0.0,offline,0.08503946866490854,nmae,block60
+v2-off-S5,v2-off-S5,0.0,offline,0.08242342186386388,nmae,block60
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.10771298739572717,nmae,block60
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.10371669315989468,nmae,block60
+v2-on-S0,v2-on-S0,0.0,online (causal),0.11997472604672589,nmae,block60
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.09632579621189333,nmae,block60
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.09422159515123207,nmae,block60
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.10155709449902153,nmae,block60
+v2-on-S2,v2-on-S2,0.0,online (causal),0.10063990837482356,nmae,block60
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.10477442718431783,nmae,block60
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.09331262610636247,nmae,block60
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.09815399325118508,nmae,block60
+v2-on-S4,v2-on-S4,0.0,online (causal),0.09352266829540436,nmae,block60
+v2-on-S5,v2-on-S5,0.0,online (causal),0.0982150140796907,nmae,block60
+baseline-linear,baseline_linear,,offline,0.2423330236233152,nmae,block900
+baseline-locf,baseline_locf,,offline,0.34669892579005607,nmae,block900
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.34669892579005607,nmae,block900
+baseline-mean,baseline_mean,,online (causal),1.204714295337725,nmae,block900
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.14283943031038734,nmae,block900
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.1484458285900804,nmae,block900
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.14218836826973216,nmae,block900
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.1409284937753207,nmae,block900
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.13826581779012018,nmae,block900
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.13377131495174013,nmae,block900
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.14030847499121768,nmae,block900
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.137466874200242,nmae,block900
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.13998241548872334,nmae,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.1375081969528055,nmae,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.1407348650273439,nmae,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.14594772064017408,nmae,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.13518447087842048,nmae,block900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.13774466851802553,nmae,block900
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.13144701362311229,nmae,block900
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.13211296126639818,nmae,block900
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.13897080456642566,nmae,block900
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.1394385203621497,nmae,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.13247128086616086,nmae,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.13089207715406484,nmae,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.13960806929997194,nmae,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.13244453378787807,nmae,block900
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.13258378206080076,nmae,block900
+v2-off-S0,v2-off-S0,0.0,offline,0.22373962594046984,nmae,block900
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.15745574321499986,nmae,block900
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.1631354746759425,nmae,block900
+v2-off-S2,v2-off-S2,0.0,offline,0.14621965073664706,nmae,block900
+v2-off-S4,v2-off-S4,0.0,offline,0.13079243468493718,nmae,block900
+v2-off-S5,v2-off-S5,0.0,offline,0.12502566081786445,nmae,block900
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.16843469799420557,nmae,block900
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.1662148357921351,nmae,block900
+v2-on-S0,v2-on-S0,0.0,online (causal),0.2879650636698258,nmae,block900
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.1505125087561438,nmae,block900
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.1526384336388826,nmae,block900
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.16195666557911112,nmae,block900
+v2-on-S2,v2-on-S2,0.0,online (causal),0.16236144427005647,nmae,block900
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.1623101478914836,nmae,block900
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.1293068750564259,nmae,block900
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.1588772081106053,nmae,block900
+v2-on-S4,v2-on-S4,0.0,online (causal),0.13751255013953254,nmae,block900
+v2-on-S5,v2-on-S5,0.0,online (causal),0.1467254341960098,nmae,block900
+baseline-linear,baseline_linear,,offline,0.2389821157865525,nmae,block900_even
+baseline-locf,baseline_locf,,offline,0.34220350540536043,nmae,block900_even
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.34220350540536043,nmae,block900_even
+baseline-mean,baseline_mean,,online (causal),1.2026593229145006,nmae,block900_even
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.14244289113328684,nmae,block900_even
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.1482469299582033,nmae,block900_even
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.14227790934740056,nmae,block900_even
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.1403680025397911,nmae,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.1384916354630663,nmae,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.13297067115815595,nmae,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.14053724056995184,nmae,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.13740149384769068,nmae,block900_even
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.1400949048269589,nmae,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.13782502000480304,nmae,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.1405632125894522,nmae,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.14571965237529175,nmae,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.13539084636157805,nmae,block900_even
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.13785971019090054,nmae,block900_even
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.13138859777917358,nmae,block900_even
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.13222266899573423,nmae,block900_even
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.13954712152339824,nmae,block900_even
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.13884548405626937,nmae,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.13267689721269862,nmae,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.13041139014655417,nmae,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.13936677893008262,nmae,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.1317309811740921,nmae,block900_even
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.13274304183236166,nmae,block900_even
+v2-off-S0,v2-off-S0,0.0,offline,0.22223809186468668,nmae,block900_even
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.15979232923072448,nmae,block900_even
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.16435261523350905,nmae,block900_even
+v2-off-S2,v2-off-S2,0.0,offline,0.1463406738012733,nmae,block900_even
+v2-off-S4,v2-off-S4,0.0,offline,0.13089778415934128,nmae,block900_even
+v2-off-S5,v2-off-S5,0.0,offline,0.12592693146821762,nmae,block900_even
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.16888700290714398,nmae,block900_even
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.1663400817334125,nmae,block900_even
+v2-on-S0,v2-on-S0,0.0,online (causal),0.28533002837094773,nmae,block900_even
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.15057089339631724,nmae,block900_even
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.1519457307750487,nmae,block900_even
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.16194800255107591,nmae,block900_even
+v2-on-S2,v2-on-S2,0.0,online (causal),0.1617094257186272,nmae,block900_even
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.16241718301743951,nmae,block900_even
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.129578223816406,nmae,block900_even
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.15942456346246628,nmae,block900_even
+v2-on-S4,v2-on-S4,0.0,online (causal),0.13761855258740416,nmae,block900_even
+v2-on-S5,v2-on-S5,0.0,online (causal),0.14688844700871664,nmae,block900_even
+baseline-linear,baseline_linear,,offline,0.2389821157865525,nmae,block900_noact
+baseline-locf,baseline_locf,,offline,0.34220350540536043,nmae,block900_noact
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.34220350540536043,nmae,block900_noact
+baseline-mean,baseline_mean,,online (causal),1.2026593229145006,nmae,block900_noact
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.28177338881497394,nmae,block900_noact
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.3187958804732653,nmae,block900_noact
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.24536412074337488,nmae,block900_noact
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.25241468911737724,nmae,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.22496722017927684,nmae,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.24141478575141978,nmae,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.2754750406698632,nmae,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.23825243837341614,nmae,block900_noact
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.22284609806232297,nmae,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.24677942026700245,nmae,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.2650605662065069,nmae,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.2693565369402088,nmae,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.24352409332412037,nmae,block900_noact
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.2554206844150243,nmae,block900_noact
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.34505147661699676,nmae,block900_noact
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.3098862076466308,nmae,block900_noact
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.2979638716367415,nmae,block900_noact
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.23767343559300774,nmae,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.2441547102997051,nmae,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.23458253989320935,nmae,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.27789541204607415,nmae,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.21058330965481095,nmae,block900_noact
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.23164857890142826,nmae,block900_noact
+v2-off-S0,v2-off-S0,0.0,offline,0.22223809186468668,nmae,block900_noact
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.20380249042767853,nmae,block900_noact
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.20850147829017973,nmae,block900_noact
+v2-off-S2,v2-off-S2,0.0,offline,0.1993677508021518,nmae,block900_noact
+v2-off-S4,v2-off-S4,0.0,offline,0.23216485866161848,nmae,block900_noact
+v2-off-S5,v2-off-S5,0.0,offline,0.2209984286679966,nmae,block900_noact
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.18598823867737568,nmae,block900_noact
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.22519742440573226,nmae,block900_noact
+v2-on-S0,v2-on-S0,0.0,online (causal),0.28533002837094773,nmae,block900_noact
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.20293903342843675,nmae,block900_noact
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.22575399770329008,nmae,block900_noact
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.25001697289325425,nmae,block900_noact
+v2-on-S2,v2-on-S2,0.0,online (causal),0.1954071642713379,nmae,block900_noact
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.21685027710242494,nmae,block900_noact
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.2234773023165888,nmae,block900_noact
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.22630661408823635,nmae,block900_noact
+v2-on-S4,v2-on-S4,0.0,online (causal),0.26339344327429803,nmae,block900_noact
+v2-on-S5,v2-on-S5,0.0,online (causal),0.2475025113760507,nmae,block900_noact
+baseline-linear,baseline_linear,,offline,0.020322991499587564,nmae,point
+baseline-locf,baseline_locf,,offline,0.030290365798524982,nmae,point
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.031013187660532095,nmae,point
+baseline-mean,baseline_mean,,online (causal),1.2058169973626385,nmae,point
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.035394102795540824,nmae,point
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.03501753303140864,nmae,point
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.03417490539601524,nmae,point
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.0351587780852451,nmae,point
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.03617679373822865,nmae,point
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.03455793926290394,nmae,point
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.03579807910519512,nmae,point
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.036778332623522356,nmae,point
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.035267589256035285,nmae,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.0351704988602748,nmae,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.034848943597,nmae,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.03535904312547271,nmae,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.03528650357317491,nmae,point
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.03525452269240472,nmae,point
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.03487737384785411,nmae,point
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.034174646623637714,nmae,point
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.034513605317994245,nmae,point
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.03530089128698072,nmae,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.03580765673827052,nmae,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.03465251940141739,nmae,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.03462372825529638,nmae,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.03495014127055245,nmae,point
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.035366795324440446,nmae,point
+v2-off-S0,v2-off-S0,0.0,offline,0.022526135778539225,nmae,point
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.024536232042463257,nmae,point
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.02585744737748344,nmae,point
+v2-off-S2,v2-off-S2,0.0,offline,0.02399034159493605,nmae,point
+v2-off-S4,v2-off-S4,0.0,offline,0.023420278554737127,nmae,point
+v2-off-S5,v2-off-S5,0.0,offline,0.02253110254118112,nmae,point
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.03657950612502964,nmae,point
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.036426768697536444,nmae,point
+v2-on-S0,v2-on-S0,0.0,online (causal),0.03600903158993511,nmae,point
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.03502005719821432,nmae,point
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.03577967057245621,nmae,point
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.03616402849419178,nmae,point
+v2-on-S2,v2-on-S2,0.0,online (causal),0.038666846088508115,nmae,point
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.0355006511364434,nmae,point
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.034566629289661435,nmae,point
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.03528171052347473,nmae,point
+v2-on-S4,v2-on-S4,0.0,online (causal),0.035865014269763566,nmae,point
+v2-on-S5,v2-on-S5,0.0,online (causal),0.03575464473326705,nmae,point
+baseline-linear,baseline_linear,,offline,0.14615556485956194,nmae,stage300
+baseline-locf,baseline_locf,,offline,0.20118395159344574,nmae,stage300
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.20118395159344574,nmae,stage300
+baseline-mean,baseline_mean,,online (causal),1.2014248377743457,nmae,stage300
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.1227077818149819,nmae,stage300
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.12207067643853448,nmae,stage300
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.12049849962938847,nmae,stage300
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.12102373533312685,nmae,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.12366204818265845,nmae,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.11835569052817738,nmae,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.118661787472499,nmae,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.12134690082419565,nmae,stage300
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.11991965400371442,nmae,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.11919897516388367,nmae,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.12083706970766389,nmae,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.12078834320999565,nmae,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.12183798874633898,nmae,stage300
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.12062412383902883,nmae,stage300
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.12235663557975401,nmae,stage300
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.12114485031614446,nmae,stage300
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.12477213560619871,nmae,stage300
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.12062726055964129,nmae,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.12359684055520001,nmae,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.11738913424031094,nmae,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.1233337110948723,nmae,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.11829274898771974,nmae,stage300
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.11738693280639749,nmae,stage300
+v2-off-S0,v2-off-S0,0.0,offline,0.13252607102155506,nmae,stage300
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.11315802967059545,nmae,stage300
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.12548040385437548,nmae,stage300
+v2-off-S2,v2-off-S2,0.0,offline,0.1192194798996311,nmae,stage300
+v2-off-S4,v2-off-S4,0.0,offline,0.1050991741669228,nmae,stage300
+v2-off-S5,v2-off-S5,0.0,offline,0.09952072885007975,nmae,stage300
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.1395948167783815,nmae,stage300
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.1337823492770454,nmae,stage300
+v2-on-S0,v2-on-S0,0.0,online (causal),0.18681062219201702,nmae,stage300
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.12507038959775443,nmae,stage300
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.1233206184633044,nmae,stage300
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.13651140113208998,nmae,stage300
+v2-on-S2,v2-on-S2,0.0,online (causal),0.13789946602627884,nmae,stage300
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.14277815419277062,nmae,stage300
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.1195645512986113,nmae,stage300
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.13217442659347856,nmae,stage300
+v2-on-S4,v2-on-S4,0.0,online (causal),0.12110443841498897,nmae,stage300
+v2-on-S5,v2-on-S5,0.0,online (causal),0.12661248766816705,nmae,stage300
+baseline-linear,baseline_linear,,offline,0.24486124571397702,nmae,stage900
+baseline-locf,baseline_locf,,offline,0.35333901033381165,nmae,stage900
+baseline-locf_causal,baseline_locf_causal,,online (causal),0.35333901033381165,nmae,stage900
+baseline-mean,baseline_mean,,online (causal),1.2046746090945026,nmae,stage900
+v2-on-S4,p5-E0-S4-s1,1.0,online (causal),0.1576032155436807,nmae,stage900
+v2-on-S4,p5-E0-S4-s2,2.0,online (causal),0.1617151171569873,nmae,stage900
+v2-on-S4,p5-E0-S4-s3,3.0,online (causal),0.16091926395000603,nmae,stage900
+v2-on-S4,p5-E0-S4-s4,4.0,online (causal),0.15772344200007984,nmae,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s0,0.0,online (causal),0.1607230082940255,nmae,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s1,1.0,online (causal),0.15000596546484282,nmae,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s2,2.0,online (causal),0.15695739547670887,nmae,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s3,3.0,online (causal),0.15881509299974458,nmae,stage900
+v2-on-S4+mass,p5-E1-S4-mass-s4,4.0,online (causal),0.1584151467141682,nmae,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s0,0.0,online (causal),0.1608984158843538,nmae,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s1,1.0,online (causal),0.15481547391870168,nmae,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s2,2.0,online (causal),0.16245770806109214,nmae,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s3,3.0,online (causal),0.15975875747251045,nmae,stage900
+v2-on-S4+mass+act,p5-E2-S4-mass-act-s4,4.0,online (causal),0.1568160408252046,nmae,stage900
+v2-on-S2B,p5-E3-S2B-s1,1.0,online (causal),0.15896808927868203,nmae,stage900
+v2-on-S2B,p5-E3-S2B-s2,2.0,online (causal),0.1591425938897701,nmae,stage900
+v2-on-S2B,p5-E3-S2B-s3,3.0,online (causal),0.16729029937852943,nmae,stage900
+v2-on-S2B,p5-E3-S2B-s4,4.0,online (causal),0.16228793058617663,nmae,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s0,0.0,online (causal),0.1627630659256411,nmae,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s1,1.0,online (causal),0.1540369425251291,nmae,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s2,2.0,online (causal),0.1642501496575152,nmae,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s3,3.0,online (causal),0.1563131579554834,nmae,stage900
+v2-on-S2B+mass,p5-E4-S2B-mass-s4,4.0,online (causal),0.15517091844613934,nmae,stage900
+v2-off-S0,v2-off-S0,0.0,offline,0.2247389879466484,nmae,stage900
+v2-off-S1-full,v2-off-S1-full,0.0,offline,0.1681439181985765,nmae,stage900
+v2-off-S1-random-0,v2-off-S1-random-0,0.0,offline,0.1933454686340909,nmae,stage900
+v2-off-S2,v2-off-S2,0.0,offline,0.17007943121783803,nmae,stage900
+v2-off-S4,v2-off-S4,0.0,offline,0.15398977905362426,nmae,stage900
+v2-off-S5,v2-off-S5,0.0,offline,0.14112028891359502,nmae,stage900
+v2-on-R-S2-0,v2-on-R-S2-0,0.0,online (causal),0.1771153074731527,nmae,stage900
+v2-on-R-S5-0,v2-on-R-S5-0,0.0,online (causal),0.1725901528345533,nmae,stage900
+v2-on-S0,v2-on-S0,0.0,online (causal),0.28995711139639474,nmae,stage900
+v2-on-S1-full,v2-on-S1-full,0.0,online (causal),0.1650389692844875,nmae,stage900
+v2-on-S1-full-xbw,v2-on-S1-full-xbw,0.0,online (causal),0.16719318137363323,nmae,stage900
+v2-on-S1-random-0,v2-on-S1-random-0,0.0,online (causal),0.1808677010010305,nmae,stage900
+v2-on-S2,v2-on-S2,0.0,online (causal),0.18098966495303562,nmae,stage900
+v2-on-S2-init-off,v2-on-S2-from-offline,0.0,online (causal),0.18612273902070117,nmae,stage900
+v2-on-S2B,v2-on-S2B,0.0,online (causal),0.15816768042865514,nmae,stage900
+v2-on-S2bw,v2-on-S2bw,0.0,online (causal),0.1769254377872638,nmae,stage900
+v2-on-S4,v2-on-S4,0.0,online (causal),0.16048463278824227,nmae,stage900
+v2-on-S5,v2-on-S5,0.0,online (causal),0.1668669792133982,nmae,stage900

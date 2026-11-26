@@ -1,0 +1,16 @@
+[
+ {
+  "name": "p5-E3-S2B-s3",
+  "args": "--graph S2B --online --steps 40000 --batch 16 --eval-batch 16 --seed 3 --physics-config configs/physics_v1.json",
+  "need_gb": 24,
+  "eval_v3": true,
+  "eval_physics": true
+ },
+ {
+  "name": "p5-E3-S2B-s4",
+  "args": "--graph S2B --online --steps 40000 --batch 16 --eval-batch 16 --seed 4 --physics-config configs/physics_v1.json",
+  "need_gb": 24,
+  "eval_v3": true,
+  "eval_physics": true
+ }
+]

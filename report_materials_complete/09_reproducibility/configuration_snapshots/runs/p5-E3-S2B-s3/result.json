@@ -1,0 +1,43 @@
+{
+  "name": "p5-E3-S2B-s3",
+  "graph": "S2B",
+  "relations": [
+    "group_membership",
+    "group_membership_rev",
+    "statistical_dynamic",
+    "statistical_dynamic_rev",
+    "statistical_state_level",
+    "statistical_state_level_rev",
+    "statistical_storage",
+    "statistical_storage_rev",
+    "statistical_switch_response",
+    "statistical_switch_response_rev"
+  ],
+  "parameters": 599890,
+  "edges_per_relation": {
+    "group_membership": 5,
+    "group_membership_rev": 5,
+    "statistical_dynamic": 51,
+    "statistical_dynamic_rev": 51,
+    "statistical_state_level": 16,
+    "statistical_state_level_rev": 16,
+    "statistical_storage": 25,
+    "statistical_storage_rev": 25,
+    "statistical_switch_response": 47,
+    "statistical_switch_response_rev": 47
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "edges_sha1": "677ad0427bc6c25799cd9ae7d28728b53f674357",
+  "torch": "2.5.1+cu124",
+  "code": {
+    "commit": "c905b1550998284b2ef0a7f101371fb3b5223946",
+    "dirty": false
+  },
+  "physics_config_sha1": "aa8b659ab6fc8862285d245ade883e710c164bda",
+  "best_step": 29000,
+  "val_overall_mae": 0.11129548644714422,
+  "train_minutes": 256.5
+}

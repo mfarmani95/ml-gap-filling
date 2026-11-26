@@ -1,0 +1,94 @@
+{
+  "run": "v2-on-R-S2-0",
+  "online": true,
+  "primary_nrmse_levelflow_long": 0.4340007298862876,
+  "primary_nmae_levelflow_long": 0.21691334363349346,
+  "levelflow_noact_nrmse": 0.49433587075510493,
+  "levelflow_block900_even_nrmse": 0.4529159901604864,
+  "overall_nrmse": 0.23692540064538573,
+  "overall_nmae": 0.12774139639121793,
+  "by_scenario": {
+    "block300": {
+      "nrmse": 0.26409,
+      "nmae": 0.13701,
+      "coverage90": 0.89707,
+      "change_corr": 0.28428
+    },
+    "block60": {
+      "nrmse": 0.18466,
+      "nmae": 0.10771,
+      "coverage90": 0.9107,
+      "change_corr": 0.28355
+    },
+    "block900": {
+      "nrmse": 0.30949,
+      "nmae": 0.16843,
+      "coverage90": 0.8678,
+      "change_corr": 0.26394
+    },
+    "block900_even": {
+      "nrmse": 0.30993,
+      "nmae": 0.16889,
+      "coverage90": 0.86494,
+      "change_corr": 0.26197
+    },
+    "block900_noact": {
+      "nrmse": 0.33736,
+      "nmae": 0.18599,
+      "coverage90": 0.839,
+      "change_corr": 0.20831
+    },
+    "point": {
+      "nrmse": 0.06782,
+      "nmae": 0.03658,
+      "coverage90": 0.95426,
+      "change_corr": 0.8107
+    },
+    "stage300": {
+      "nrmse": 0.26396,
+      "nmae": 0.13959,
+      "coverage90": 0.89113,
+      "change_corr": 0.25651
+    },
+    "stage900": {
+      "nrmse": 0.33154,
+      "nmae": 0.17712,
+      "coverage90": 0.86746,
+      "change_corr": 0.22788
+    }
+  },
+  "primary_nodes": [
+    "FIT101",
+    "LIT101",
+    "FIT201",
+    "FIT301",
+    "LIT301",
+    "FIT401",
+    "LIT401",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT601"
+  ],
+  "cases": 22178,
+  "seconds": 307,
+  "config": {
+    "graph": "R-S2-0",
+    "name": "v2-on-R-S2-0",
+    "seed": 0,
+    "steps": 40000,
+    "batch": 16,
+    "window": 1800,
+    "patch": 10,
+    "dim": 64,
+    "layers": 3,
+    "lr": 0.001,
+    "eval_every": 1000,
+    "val_stride": 300,
+    "eval_batch": 16,
+    "online": true,
+    "model": "v2",
+    "refine_layers": 1,
+    "init": null
+  }
+}

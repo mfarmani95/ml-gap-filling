@@ -1,8 +1,10 @@
 # ML gap filling for SWaT
 
 Research workspace for sensor gap filling with temporal and graph models. The current
-implementation audits downloaded CSVs and produces exploratory plots; it does not yet
-train a GNN. Start with the data audit before fixing graph topology or training splits.
+implementation trains online/offline temporal GNNs and compares statistical, documented,
+hybrid and controlled graph variants on a training-only graph design and chronological
+2015 split. Read the [completed graph audit and results](docs/graph-audit-and-s4-s5-report.md)
+for the November 2026 runs. The final test period remains reserved.
 
 ## Setup and analysis
 

@@ -1,0 +1,87 @@
+edge_id,source,target,relation,provenance,documentation,stat_tier,strength
+S4-001,MV101,DPIT301,actuator_to_sensor,both,"S2: Table 5, rows 1-2 (explicit_dependency) | S3: Table II (causal capability sets of successful on-testbed tests); goal FIT101 High/Low (experimental_test)",A,0.9936474610936828
+S4-002,LIT101,P203,control,documented,"S2: Table 6, row 1 (explicit_dependency)",B,0.7030982035296292
+S4-003,LIT101,P101,control,documented,"S2: Table 6, row 3 (explicit_dependency)",B,0.9274593445944548
+S4-005,LIT301,P101,control,documented,"S2: Table 6, rows 3 and 5 (explicit_dependency)",B,0.6288250105940506
+S4-007,LIT301,MV201,control,documented,"S2: Table 6, row 7 (explicit_dependency)",B,0.6687617874253249
+S4-008,P101,FIT601,actuator_to_sensor,both,S3: Figure 2 (physical_projection) | S3: Table II (causal capability sets of successful on-testbed tests); goal FIT201 High/Low (experimental_test),A,0.9924018436943668
+S4-012,FIT201,P302,control,both,"S2: Table 5, row 7 (explicit_dependency)",A,0.9963475651441528
+S4-013,FIT201,MV101,control,both,"S2: Table 5, row 7 (explicit_dependency)",A,0.7977658287710687
+S4-018,AIT202,P205,control,documented,"S2: Table 6, row 15 (explicit_dependency)",below_C,0.3059213809441075
+S4-020,AIT203,P205,control,documented,"S2: Table 6, row 17 (explicit_dependency)",B,0.7749249137749848
+S4-023,LIT301,P602,control,documented,"S2: Table 5, row 9; Table 6, row 21 (explicit_dependency)",B,0.5115655317229949
+S4-025,LIT401,P302,control,documented,"S2: Table 6, row 21 (explicit_dependency)",B,0.6307991624962892
+S4-027,P302,FIT101,actuator_to_sensor,documented,"S3: Figure 2 (physical_projection) | S3: Table II (causal capability sets of successful on-testbed tests); goal FIT301 Low (P301, P302 off) (experimental_test)",B,0.9803302919870148
+S4-042,FIT101,LIT101,tank_storage,both,S3: Figure 2 (physical_projection),A,0.9482766784641083
+S4-043,FIT201,LIT401,tank_storage,documented,S1: Figure 2 (physical_projection),B,0.9412922103494684
+S4-044,FIT201,LIT301,tank_storage,both,S1: Figure 2 (physical_projection),A,0.7996011927131462
+S4-045,FIT301,LIT301,tank_storage,both,S3: Figure 2 (physical_projection),A,0.659291768592898
+S4-046,FIT301,LIT401,tank_storage,both,S3: Figure 2 (physical_projection),A,0.9915114440634286
+S4-047,FIT401,LIT101,tank_storage,documented,S1: Figure 2 (physical_projection),B,0.5071548387656661
+S4-050,P302,FIT601,actuator_to_sensor,documented,"S3: Section II, paragraph following Figure 2 (explicit_dependency) | S3: Table II (causal capability sets of successful on-testbed tests); goal DPIT301 Low (P301, P302 off) (experimental_test)",B,0.9629200694220684
+S4-051,MV301,LIT301,actuator_to_sensor,documented,"S3: Section II, paragraph following Figure 2 (explicit_dependency) | S3: Table II (causal capability sets of successful on-testbed tests); goal DPIT301 Low (MV301, MV303 open, P602 on = backwash) (experimental_test)",B,0.9292354897929018
+S4-052,MV302,LIT301,actuator_to_sensor,both,"S3: Section II, paragraph following Figure 2 (explicit_dependency) | S3: Table II (causal capability sets of successful on-testbed tests); goal DPIT301 Low (MV302 close) (experimental_test)",A,0.988339396935998
+S4-053,MV303,LIT301,actuator_to_sensor,documented,"S3: Section II, paragraph following Figure 2 (explicit_dependency) | S3: Table II (causal capability sets of successful on-testbed tests); goal DPIT301 Low (MV301, MV303 open, P602 on = backwash) (experimental_test)",B,0.8020214524997573
+S4-054,P602,LIT101,actuator_to_sensor,documented,"S3: Section II, paragraph following Figure 2 (explicit_dependency) | S3: Table II (causal capability sets of successful on-testbed tests); goal DPIT301 Low (MV301, MV303 open, P602 on = backwash) (experimental_test)",B,0.929193083417778
+S4-055,DPIT301,P203,control,documented,"S1: Section II, backwash description (physical_projection)",B,0.929193083417778
+S4-056,P602,AIT203,actuator_to_sensor,documented,"S3: Figure 2 and UF discussion (physical_projection) | S3: Table II (causal capability sets of successful on-testbed tests); goal FIT601 High/Low (with MV301, MV303 open) (experimental_test)",B,1.0
+S4-059,P203,LIT301,actuator_to_sensor,documented,S3: Figure 2 (physical_projection),below_C,0.3059213809441075
+S4-061,P205,DPIT301,actuator_to_sensor,documented,S3: Figure 2 (physical_projection),B,0.7749249137749848
+S4-065,AIT202,FIT501,physical_transport,documented,S1: Figure 2; Section II (physical_projection),below_C,0.2227311069045427
+S4-066,AIT402,FIT502,physical_transport,both,S1: Figure 2; Section II (physical_projection),A,0.9730932001773236
+S4-067,AIT201,AIT501,physical_transport,documented,S1: Figure 2; Section II (physical_projection),below_C,0.089340797904802
+S4-068,AIT503,FIT503,physical_transport,documented,S1: Figure 2 (physical_projection),B,0.7164290997763277
+S4-069,FIT501,AIT504,physical_transport,documented,S3: Figure 2 (physical_projection),below_C,0.1387415402251935
+S4-070,FIT501,AIT502,physical_transport,documented,S3: Figure 2 (physical_projection),below_C,0.1759338395351932
+S4-071,MV201,DPIT301,actuator_to_sensor,both,S3: Table II (causal capability sets of successful on-testbed tests); goal FIT201 High/Low (experimental_test),A,0.9946377705192982
+S4-072,MV301,DPIT301,actuator_to_sensor,documented,"S3: Table II (causal capability sets of successful on-testbed tests); goal FIT601 High (with MV303 open, P602 on) (experimental_test)",B,1.0
+S4-073,MV303,FIT301,actuator_to_sensor,documented,"S3: Table II (causal capability sets of successful on-testbed tests); goal FIT601 High (with MV301 open, P602 on) (experimental_test)",B,1.0
+S4-074,MV302,LIT101,actuator_to_sensor,both,S3: Table II (causal capability sets of successful on-testbed tests); goal FIT301 Low (MV302 close) (experimental_test),A,0.9566128291439492
+S4-075,MV101,FIT601,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT101 High/Low (experimental_test),B,0.7030982035296292
+S4-076,P101,LIT401,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT101 High/Low (experimental_test),B,0.9274593445944548
+S4-078,MV201,FIT301,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT101 High (MV201 close) (experimental_test),B,0.927408693325804
+S4-079,MV201,FIT201,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT301 High/Low (experimental_test),B,0.6687617874253249
+S4-080,P101,FIT201,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT301 High (experimental_test),B,0.6288250105940506
+S4-083,P302,LIT101,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT301 High/Low (experimental_test),B,0.5115655317229949
+S4-084,MV302,LIT401,actuator_to_sensor,both,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT301 High/Low (experimental_test),A,0.5266579216381859
+S4-085,MV302,AIT202,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT401 High/Low (experimental_test),B,0.6398870701661175
+S4-087,P302,DPIT301,actuator_to_sensor,documented,S3: Table II (causal capability sets of successful on-testbed tests); goal LIT401 High/Low (experimental_test),B,0.6307991624962892
+S4-090,FIT401,AIT503,physical_transport,both,S3: Figure 2 (stage overview; later configuration) (physical_projection),A,0.7278578503091293
+S2-045,MV201,AG_transfer,group_membership,representation,co-switching group (training data),,
+S2-046,P101,AG_transfer,group_membership,representation,co-switching group (training data),,
+S2-047,P203,AG_transfer,group_membership,representation,co-switching group (training data),,
+S2-048,MV301,AG_backwash,group_membership,representation,co-switching group (training data),,
+S2-049,P602,AG_backwash,group_membership,representation,co-switching group (training data),,
+S2-002,FIT101,FIT201,statistical_storage,statistical,,A,0.757102052198227
+S2-003,FIT101,DPIT301,statistical_storage,statistical,,A,0.6324273474678525
+S2-004,FIT101,LIT401,statistical_storage,statistical,,A,0.6169566249043458
+S2-005,LIT101,PIT503,statistical_dynamic,statistical,,C,0.3232737165327348
+S2-006,LIT101,DPIT301,statistical_storage,statistical,,A,0.8113871320102524
+S2-007,LIT101,FIT301,statistical_storage,statistical,,A,0.8016163330660921
+S2-008,LIT101,LIT301,statistical_storage,statistical,,A,0.9269472831344764
+S2-009,AIT202,FIT301,statistical_dynamic,statistical,,C,0.3237486980685767
+S2-010,AIT202,LIT301,statistical_dynamic,statistical,,C,0.3315640246277443
+S2-011,AIT202,LIT401,statistical_dynamic,statistical,,C,0.3379683530777512
+S2-012,AIT203,FIT201,statistical_dynamic,statistical,,C,0.4793242616365071
+S2-013,AIT203,AIT501,statistical_dynamic,statistical,,C,0.3774234853586834
+S2-014,AIT203,AIT502,statistical_dynamic,statistical,,C,0.4018749614031386
+S2-015,FIT201,DPIT301,statistical_dynamic,statistical,,A,0.7756387178360964
+S2-016,FIT201,AIT402,statistical_dynamic,statistical,,A,0.7773542695822989
+S2-018,FIT201,AIT503,statistical_dynamic,statistical,,A,0.804630743311984
+S2-019,DPIT301,AIT502,statistical_dynamic,statistical,,A,0.9819988113483556
+S2-020,DPIT301,PIT501,statistical_dynamic,statistical,,A,0.6580383610876999
+S2-021,DPIT301,FIT301,statistical_storage,statistical,,A,0.9974988581398188
+S2-024,LIT301,LIT401,statistical_dynamic,statistical,,A,0.7685953893367639
+S2-025,AIT402,PIT503,statistical_dynamic,statistical,,C,0.3666927801570371
+S2-028,FIT401,AIT402,statistical_dynamic,statistical,,A,0.6580896312575748
+S2-029,FIT401,LIT301,statistical_dynamic,statistical,,A,0.652288807828806
+S2-030,AIT501,PIT503,statistical_dynamic,statistical,,C,0.3239670939472873
+S2-031,AIT501,PIT501,statistical_dynamic,statistical,,C,0.3108003502349707
+S2-032,FIT501,FIT301,statistical_dynamic,statistical,,A,0.722824326588624
+S2-033,FIT501,FIT201,statistical_dynamic,statistical,,A,0.7163090130035614
+S2-034,PIT501,AIT202,statistical_dynamic,statistical,,A,0.972098344040906
+S2-036,AG_transfer,LIT401,statistical_state_level,both,C012:control:explicit_dependency,A,0.9963475651441528
+S2-037,P205,LIT301,statistical_state_level,statistical,,A,0.5658988551364461
+S2-039,P205,FIT201,statistical_state_level,statistical,,C,0.348978254281715
+S2-040,P205,LIT101,statistical_state_level,statistical,,C,0.3587447817788716
+S2-041,MV302,FIT201,statistical_state_level,statistical,,A,0.5481654884237253

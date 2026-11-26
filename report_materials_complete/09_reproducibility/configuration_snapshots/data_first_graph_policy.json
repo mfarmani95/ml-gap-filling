@@ -1,0 +1,23 @@
+{
+  "version": "data-first-2015-v2",
+  "purpose": "Exploratory connection selection, not calibrated probabilities or physical laws",
+  "lag": {
+    "min_abs_full_change_r": 0.15,
+    "min_abs_block_median": 0.15,
+    "min_valid_blocks": 10,
+    "min_sign_agreement": 0.8,
+    "allow_search_boundary": false
+  },
+  "cosine_level": {
+    "min_abs_full_centered_cosine": 0.8,
+    "min_abs_block_median": 0.8,
+    "min_valid_blocks": 10,
+    "min_sign_agreement": 0.9
+  },
+  "max_flagged_state_sign_reversals": 0,
+  "combination": "lag OR centered-level-cosine, each with its own stability checks",
+  "raw_cosine_selects_edges": false,
+  "categorical_integer_cosine_allowed": false,
+  "numerical_physics_enabled": false,
+  "split": null
+}

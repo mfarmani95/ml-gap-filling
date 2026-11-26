@@ -1,0 +1,34 @@
+{
+  "name": "v2-on-R-S2-0",
+  "graph": "R-S2-0",
+  "relations": [
+    "group_membership",
+    "group_membership_rev",
+    "statistical_dynamic",
+    "statistical_dynamic_rev",
+    "statistical_state_level",
+    "statistical_state_level_rev",
+    "statistical_storage",
+    "statistical_storage_rev"
+  ],
+  "parameters": 534354,
+  "edges_per_relation": {
+    "group_membership": 5,
+    "group_membership_rev": 5,
+    "statistical_dynamic": 25,
+    "statistical_dynamic_rev": 25,
+    "statistical_state_level": 10,
+    "statistical_state_level_rev": 10,
+    "statistical_storage": 9,
+    "statistical_storage_rev": 9
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "edges_sha1": "ddc6b11172ce91e53a3c5274292ad9d65be2f12e",
+  "torch": "2.5.1+cu124",
+  "best_step": 36000,
+  "val_overall_mae": 0.12774149791574882,
+  "train_minutes": 558.2
+}

@@ -1,0 +1,21 @@
+{"name": "p5-E0-S4-s4", "graph": "S4", "relations": ["actuator_to_sensor", "actuator_to_sensor_rev", "control", "control_rev", "group_membership", "group_membership_rev", "physical_transport", "physical_transport_rev", "tank_storage", "tank_storage_rev"], "parameters": 599890, "edges_per_relation": {"actuator_to_sensor": 24, "actuator_to_sensor_rev": 24, "control": 11, "control_rev": 11, "group_membership": 5, "group_membership_rev": 5, "physical_transport": 7, "physical_transport_rev": 7, "tank_storage": 6, "tank_storage_rev": 6}, "val_cases": 17302, "quick_cases": 2166, "online": true, "transfer": null, "edges_sha1": "2efe5961e0da3dfc64a2c19ca9d13a902ccd2d7a", "torch": "2.5.1+cu124", "code": {"commit": "723f87e92de1942350b1b882196c1f45041b4ac8", "dirty": false}, "physics_config_sha1": "aa8b659ab6fc8862285d245ade883e710c164bda"}
+Traceback (most recent call last):
+  File "/scr/farmani/SWAT/scripts/train_gnn.py", line 314, in <module>
+    main()
+  File "/scr/farmani/SWAT/scripts/train_gnn.py", line 200, in main
+    mean, log_var = model(features, states)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/scr/farmani/SWAT/src/swat_gapfill/gnn/model.py", line 333, in forward
+    e = e + self.drop(space(s).view(b, t, n, d).permute(0, 2, 1, 3))
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/scr/farmani/SWAT/src/swat_gapfill/gnn/model.py", line 50, in forward
+    return self._sparse(x) if self.mode == "sparse" else self._dense(x)
+  File "/scr/farmani/SWAT/src/swat_gapfill/gnn/model.py", line 72, in _sparse
+    out = out.index_add(1, dst, weights[..., None].to(v.dtype) * v)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 560.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 55.75 MiB is free. Process 1623598 has 14.77 GiB memory in use. Process 1626533 has 14.77 GiB memory in use. Process 1912436 has 7.74 GiB memory in use. Including non-PyTorch memory, this process has 10.01 GiB memory in use. Of the allocated memory 9.25 GiB is allocated by PyTorch, and 274.99 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
