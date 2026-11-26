@@ -1,0 +1,23 @@
+{
+  "name": "on-S0-from-offline-seed0",
+  "graph": "S0",
+  "relations": [],
+  "parameters": 271442,
+  "edges_per_relation": {},
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": {
+    "source": "runs/S0-seed0/best.pt",
+    "loaded": 68,
+    "skipped": [
+      "head.bias",
+      "head.weight",
+      "norm.bias",
+      "norm.weight"
+    ]
+  },
+  "best_step": 14000,
+  "val_overall_mae": 0.20698311856666776,
+  "train_minutes": 177.9
+}

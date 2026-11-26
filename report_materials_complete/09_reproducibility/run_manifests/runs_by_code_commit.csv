@@ -1,0 +1,6 @@
+code_commit,run_folder
+0c782224ff2f530845e0b94d52063e6beba13a24,p5-E0-S4-s4 p5-E3-S2B-s1 p5-E3-S2B-s2
+11bf4cb0b4ccd5129c5a0e54f2c5c4f76390cf3a,p5-E0-S4-s1 p5-E1-S4-mass-s0 p5-E2-S4-mass-act-s0 p5-E4-S2B-mass-s0
+723f87e92de1942350b1b882196c1f45041b4ac8,p5-E0-S4-s2 p5-E0-S4-s3 p5-E1-S4-mass-s1 p5-E1-S4-mass-s2 p5-E1-S4-mass-s3 p5-E1-S4-mass-s4 p5-E2-S4-mass-act-s1 p5-E2-S4-mass-act-s2 p5-E2-S4-mass-act-s3 p5-E2-S4-mass-act-s4 p5-E4-S2B-mass-s1 p5-E4-S2B-mass-s2 p5-E4-S2B-mass-s3 p5-E4-S2B-mass-s4
+c905b1550998284b2ef0a7f101371fb3b5223946,p5-E3-S2B-s3 p5-E3-S2B-s4
+not recorded (runs before 2026-11-23),S0-seed0 S1-full-seed0 S1-random-0-seed0 S2-seed0 on-S0-from-offline-seed0 on-S0-seed0 on-S1-full-seed0 on-S1-random-0-seed0 on-S2-from-offline-seed0 on-S2-seed0 v2-off-S0 v2-off-S1-full v2-off-S1-random-0 v2-off-S2 v2-off-S4 v2-off-S5 v2-on-R-S2-0 v2-on-R-S5-0 v2-on-S0 v2-on-S1-full v2-on-S1-full-xbw v2-on-S1-random-0 v2-on-S2 v2-on-S2-from-offline v2-on-S2B v2-on-S2bw v2-on-S4 v2-on-S5 baselines (mean) baselines (locf_causal) baselines (locf) baselines (linear)

@@ -1,0 +1,67 @@
+[
+  {
+    "constraint_id": "K1",
+    "equipment": "T101",
+    "level": "LIT101",
+    "candidate_inflows": [
+      "FIT101"
+    ],
+    "candidate_outflows": [
+      "FIT201"
+    ],
+    "additional_paths": [
+      "P601 return",
+      "maintenance drain"
+    ],
+    "status": "not_ready",
+    "needed": "Tank geometry/learned scale; units; return measurement and maintenance exclusion"
+  },
+  {
+    "constraint_id": "K2",
+    "equipment": "T301",
+    "level": "LIT301",
+    "candidate_inflows": [
+      "FIT201"
+    ],
+    "candidate_outflows": [
+      "FIT301"
+    ],
+    "additional_paths": [
+      "mode-dependent branches"
+    ],
+    "status": "not_ready",
+    "needed": "Confirm FIT301 is valid tank-outflow proxy in selected mode; units and storage scale"
+  },
+  {
+    "constraint_id": "K3",
+    "equipment": "T401",
+    "level": "LIT401",
+    "candidate_inflows": [
+      "FIT301"
+    ],
+    "candidate_outflows": [
+      "FIT401"
+    ],
+    "additional_paths": [
+      "UF branches/backwash"
+    ],
+    "status": "not_ready",
+    "needed": "Confirm net UF inflow; units; geometry/scale and delay"
+  },
+  {
+    "constraint_id": "K4",
+    "equipment": "RO",
+    "candidate_inflows": [
+      "FIT501"
+    ],
+    "candidate_outflows": [
+      "FIT502",
+      "FIT503"
+    ],
+    "additional_paths": [
+      "FIT504 unresolved recirculation"
+    ],
+    "status": "not_ready",
+    "needed": "Resolve all meter boundaries and bypass/recirculation; no flow-sum equality yet"
+  }
+]

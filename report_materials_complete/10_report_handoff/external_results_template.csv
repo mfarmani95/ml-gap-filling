@@ -1,0 +1,2 @@
+model,model_version,mode,architecture,parameters,train_steps_or_epochs,seed,split_id,mask_id,normalization,gap_scenario,channel,n_hidden_seconds,sum_sq_norm_error,sum_abs_norm_error,change_corr,coverage90,width90
+EXAMPLE_ONLY_DO_NOT_USE,,online,,,,0,swat2015_normal_v1_split_2015-11-15,v3_val_seed123_w1800_s300,train_std,block300,LIT101,,,,,,

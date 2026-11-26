@@ -1,0 +1,12 @@
+graph,nodes,evidence_edges,membership_edges,directed_messages_incl_reverse,relation_types,density_undirected,cross_stage_evidence_edges,scored_targets_without_neighbour,edges_sha1_as_in_run_logs
+S0,53,0,0,0,(self only),0.0,0,AIT201 AIT202 AIT203 AIT402 AIT501 AIT502 AIT503 AIT504 DPIT301 FIT101 FIT201 FIT301 FIT401 FIT501 FIT502 FIT503 FIT601 LIT101 LIT301 LIT401 PIT501 PIT502 PIT503,bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f
+S1-random-0,53,44,5,98,group_membership statistical_dynamic statistical_state_level statistical_storage,0.0356,38,AIT201 AIT504 FIT502 FIT503 FIT601 PIT502,3c2de56784fa6f613f3f6174b832d74630c2579b
+R-S2-0,53,44,5,98,group_membership statistical_dynamic statistical_state_level statistical_storage,0.0356,38,AIT201 AIT504 FIT502 FIT503 FIT601 PIT502,ddc6b11172ce91e53a3c5274292ad9d65be2f12e
+S1-full,53,2756,0,2756,full,1.0,2274,,211070d35a19365828fc571f845ff7f7bf869a5d
+S1-full-xbw,53,2748,0,2748,full,0.9971,2268,,b892e754913ba1b053c54a4e6cf01ffa3c73e231
+S2,53,44,5,98,group_membership statistical_dynamic statistical_state_level statistical_storage,0.0356,27,AIT201 AIT504 FIT502 FIT503 FIT601 PIT502,e342028c343736ac39f116aee3802e77a4039111
+S2bw,53,47,5,104,actuator_to_sensor group_membership statistical_dynamic statistical_state_level statistical_storage,0.0377,29,AIT201 AIT504 FIT502 FIT503 PIT502,8c3066195fbb6dbeef42035edfae4cab7d29e66f
+S2B,53,139,5,288,group_membership statistical_dynamic statistical_state_level statistical_storage statistical_switch_response,0.1045,102,FIT502 FIT503 PIT502,677ad0427bc6c25799cd9ae7d28728b53f674357
+S4,53,48,5,106,actuator_to_sensor control group_membership physical_transport tank_storage,0.0385,20,PIT501 PIT502 PIT503,2efe5961e0da3dfc64a2c19ca9d13a902ccd2d7a
+S5,53,81,5,172,actuator_to_sensor control group_membership physical_transport statistical_dynamic statistical_state_level statistical_storage tank_storage,0.0624,43,PIT502,eda3be6ad2897da1fdc4e1f2657e998f76c7a75b
+R-S5-0,53,81,5,172,actuator_to_sensor control group_membership physical_transport statistical_dynamic statistical_state_level statistical_storage tank_storage,0.0624,60,PIT502,04f0885eda3ba82f8b6ff8722158086ce9d168d5

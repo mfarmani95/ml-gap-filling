@@ -1,0 +1,38 @@
+{
+  "name": "v2-on-S2bw",
+  "graph": "S2bw",
+  "relations": [
+    "actuator_to_sensor",
+    "actuator_to_sensor_rev",
+    "group_membership",
+    "group_membership_rev",
+    "statistical_dynamic",
+    "statistical_dynamic_rev",
+    "statistical_state_level",
+    "statistical_state_level_rev",
+    "statistical_storage",
+    "statistical_storage_rev"
+  ],
+  "parameters": 599890,
+  "edges_per_relation": {
+    "actuator_to_sensor": 3,
+    "actuator_to_sensor_rev": 3,
+    "group_membership": 5,
+    "group_membership_rev": 5,
+    "statistical_dynamic": 25,
+    "statistical_dynamic_rev": 25,
+    "statistical_state_level": 10,
+    "statistical_state_level_rev": 10,
+    "statistical_storage": 9,
+    "statistical_storage_rev": 9
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "edges_sha1": "8c3066195fbb6dbeef42035edfae4cab7d29e66f",
+  "torch": "2.5.1+cu124",
+  "best_step": 31000,
+  "val_overall_mae": 0.1207900569917602,
+  "train_minutes": 697.7
+}

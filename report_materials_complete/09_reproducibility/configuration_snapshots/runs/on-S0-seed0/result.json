@@ -1,0 +1,14 @@
+{
+  "name": "on-S0-seed0",
+  "graph": "S0",
+  "relations": [],
+  "parameters": 271442,
+  "edges_per_relation": {},
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "best_step": 14000,
+  "val_overall_mae": 0.2112103213043146,
+  "train_minutes": 163.8
+}

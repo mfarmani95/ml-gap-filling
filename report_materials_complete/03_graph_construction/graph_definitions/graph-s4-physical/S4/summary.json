@@ -1,0 +1,45 @@
+{
+  "scenario": "S4",
+  "nodes": 53,
+  "evidence_edges": 48,
+  "membership_edges": 5,
+  "messages_including_reverse": 106,
+  "edges_by_relation": {
+    "actuator_to_sensor": 24,
+    "control": 11,
+    "physical_transport": 7,
+    "tank_storage": 6
+  },
+  "edges_by_provenance": {
+    "documented": 48
+  },
+  "targets_without_neighbours": [
+    "PIT501",
+    "PIT502",
+    "PIT503"
+  ],
+  "nodes_without_neighbours": [
+    "AIT401",
+    "FIT504",
+    "MV304",
+    "P102",
+    "P201",
+    "P202",
+    "P204",
+    "P206",
+    "P301",
+    "P401",
+    "P402",
+    "P403",
+    "P404",
+    "P501",
+    "P502",
+    "P601",
+    "P603",
+    "PIT501",
+    "PIT502",
+    "PIT503",
+    "UV401"
+  ],
+  "density_undirected": 0.0385
+}
