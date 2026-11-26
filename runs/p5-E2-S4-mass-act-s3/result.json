@@ -1,0 +1,43 @@
+{
+  "name": "p5-E2-S4-mass-act-s3",
+  "graph": "S4",
+  "relations": [
+    "actuator_to_sensor",
+    "actuator_to_sensor_rev",
+    "control",
+    "control_rev",
+    "group_membership",
+    "group_membership_rev",
+    "physical_transport",
+    "physical_transport_rev",
+    "tank_storage",
+    "tank_storage_rev"
+  ],
+  "parameters": 599890,
+  "edges_per_relation": {
+    "actuator_to_sensor": 24,
+    "actuator_to_sensor_rev": 24,
+    "control": 11,
+    "control_rev": 11,
+    "group_membership": 5,
+    "group_membership_rev": 5,
+    "physical_transport": 7,
+    "physical_transport_rev": 7,
+    "tank_storage": 6,
+    "tank_storage_rev": 6
+  },
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "transfer": null,
+  "edges_sha1": "2efe5961e0da3dfc64a2c19ca9d13a902ccd2d7a",
+  "torch": "2.5.1+cu124",
+  "code": {
+    "commit": "723f87e92de1942350b1b882196c1f45041b4ac8",
+    "dirty": false
+  },
+  "physics_config_sha1": "aa8b659ab6fc8862285d245ade883e710c164bda",
+  "best_step": 40000,
+  "val_overall_mae": 0.10886689959803526,
+  "train_minutes": 683.8
+}

@@ -348,7 +348,7 @@ def figures(seeds, con, chan, phys):
     ax.set_xticks(
         range(len(sel)),
         [
-            f"{r.contrast}\n({r.n_seeds_improved}/{r.n_pairs} seeds better)"
+            f"{r.contrast}\n({int(r.n_seeds_improved)}/{r.n_pairs} seeds better)"
             for r in sel.itertuples()
         ],
     )

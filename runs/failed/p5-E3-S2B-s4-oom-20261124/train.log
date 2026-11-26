@@ -1,0 +1,27 @@
+{"name": "p5-E3-S2B-s4", "graph": "S2B", "relations": ["group_membership", "group_membership_rev", "statistical_dynamic", "statistical_dynamic_rev", "statistical_state_level", "statistical_state_level_rev", "statistical_storage", "statistical_storage_rev", "statistical_switch_response", "statistical_switch_response_rev"], "parameters": 599890, "edges_per_relation": {"group_membership": 5, "group_membership_rev": 5, "statistical_dynamic": 51, "statistical_dynamic_rev": 51, "statistical_state_level": 16, "statistical_state_level_rev": 16, "statistical_storage": 25, "statistical_storage_rev": 25, "statistical_switch_response": 47, "statistical_switch_response_rev": 47}, "val_cases": 17302, "quick_cases": 2166, "online": true, "transfer": null, "edges_sha1": "677ad0427bc6c25799cd9ae7d28728b53f674357", "torch": "2.5.1+cu124", "code": {"commit": "723f87e92de1942350b1b882196c1f45041b4ac8", "dirty": false}, "physics_config_sha1": "aa8b659ab6fc8862285d245ade883e710c164bda"}
+Traceback (most recent call last):
+  File "/scr/farmani/SWAT/scripts/train_gnn.py", line 314, in <module>
+    main()
+  File "/scr/farmani/SWAT/scripts/train_gnn.py", line 200, in main
+    mean, log_var = model(features, states)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/scr/farmani/SWAT/src/swat_gapfill/gnn/model.py", line 334, in forward
+    e = e + self.drop(ff(ff_norm(e)))
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/container.py", line 250, in forward
+    input = module(input)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/modules/dropout.py", line 70, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/scr/farmani/SWAT/.venv/lib64/python3.9/site-packages/torch/nn/functional.py", line 1425, in dropout
+    _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 746.00 MiB. GPU 0 has a total capacity of 47.37 GiB of which 185.06 MiB is free. Process 1835157 has 14.77 GiB memory in use. Process 1973204 has 11.68 GiB memory in use. Including non-PyTorch memory, this process has 20.72 GiB memory in use. Of the allocated memory 16.48 GiB is allocated by PyTorch, and 3.73 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

@@ -1,0 +1,98 @@
+{
+  "run": "p5-E4-S2B-mass-s4",
+  "online": true,
+  "primary_nrmse_levelflow_long": 0.295137666931627,
+  "primary_nmae_levelflow_long": 0.17477704025857246,
+  "levelflow_noact_nrmse": 0.6191591969041326,
+  "levelflow_block900_even_nrmse": 0.28611669160419634,
+  "overall_nrmse": 0.1744084901016628,
+  "overall_nmae": 0.10607243830513731,
+  "by_scenario": {
+    "block300": {
+      "nrmse": 0.1592,
+      "nmae": 0.10469,
+      "coverage90": 0.91165,
+      "change_corr": 0.44671
+    },
+    "block60": {
+      "nrmse": 0.13913,
+      "nmae": 0.09124,
+      "coverage90": 0.91184,
+      "change_corr": 0.44351
+    },
+    "block900": {
+      "nrmse": 0.20999,
+      "nmae": 0.13258,
+      "coverage90": 0.89732,
+      "change_corr": 0.42951
+    },
+    "block900_even": {
+      "nrmse": 0.2095,
+      "nmae": 0.13274,
+      "coverage90": 0.89693,
+      "change_corr": 0.42823
+    },
+    "block900_noact": {
+      "nrmse": 0.40624,
+      "nmae": 0.23165,
+      "coverage90": 0.82445,
+      "change_corr": 0.20759
+    },
+    "point": {
+      "nrmse": 0.06427,
+      "nmae": 0.03537,
+      "coverage90": 0.9552,
+      "change_corr": 0.82839
+    },
+    "stage300": {
+      "nrmse": 0.20037,
+      "nmae": 0.11739,
+      "coverage90": 0.89836,
+      "change_corr": 0.36176
+    },
+    "stage900": {
+      "nrmse": 0.2735,
+      "nmae": 0.15517,
+      "coverage90": 0.88906,
+      "change_corr": 0.3149
+    }
+  },
+  "primary_nodes": [
+    "FIT101",
+    "LIT101",
+    "FIT201",
+    "FIT301",
+    "LIT301",
+    "FIT401",
+    "LIT401",
+    "FIT501",
+    "FIT502",
+    "FIT503",
+    "FIT601"
+  ],
+  "cases": 22178,
+  "seconds": 160,
+  "config": {
+    "graph": "S2B",
+    "name": "p5-E4-S2B-mass-s4",
+    "seed": 4,
+    "steps": 40000,
+    "batch": 16,
+    "window": 1800,
+    "patch": 10,
+    "dim": 64,
+    "layers": 3,
+    "lr": 0.001,
+    "eval_every": 1000,
+    "val_stride": 300,
+    "eval_batch": 16,
+    "online": true,
+    "model": "v2",
+    "refine_layers": 1,
+    "init": null,
+    "physics_config": "configs/physics_v1.json",
+    "lambda_mass": 0.003,
+    "lambda_act": 0.0,
+    "grad_diagnostics": false
+  }
+}
