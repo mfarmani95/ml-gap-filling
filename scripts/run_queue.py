@@ -13,7 +13,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED = (6, 7)
+ALLOWED = (4, 5, 6, 7)
 MARGIN_GB = 2.0
 SETTLE_S = 120  # let a new job allocate its memory before judging free space again
 
