@@ -49,6 +49,7 @@ CATALOG = []
 
 
 def style():
+    plt.rcParams["svg.hashsalt"] = "swat-report-materials"  # deterministic SVG ids
     plt.rcParams.update({
         "figure.facecolor": SURFACE, "axes.facecolor": SURFACE, "savefig.facecolor": SURFACE,
         "axes.edgecolor": GRID, "axes.labelcolor": INK2, "axes.titleweight": "bold",
@@ -62,8 +63,9 @@ def style():
 def save(fig, group, fid, name, inputs, metric, mode, seeds, evidence, note=""):
     out = FIG / group
     out.mkdir(parents=True, exist_ok=True)
-    for ext in ("pdf", "svg", "png"):
-        fig.savefig(out / f"{fid}_{name}.{ext}", dpi=200, bbox_inches="tight")
+    meta = {"pdf": {"CreationDate": None, "ModDate": None}, "svg": {"Date": None}, "png": {}}
+    for ext in ("pdf", "svg", "png"):  # fixed metadata: reruns give identical files
+        fig.savefig(out / f"{fid}_{name}.{ext}", dpi=200, bbox_inches="tight", metadata=meta[ext])
     plt.close(fig)
     CATALOG.append({"id": fid, "file": f"08_figures/{group}/{fid}_{name}.[pdf|svg|png]",
                     "inputs": inputs, "metric": metric, "mode": mode, "seeds": seeds,
@@ -633,7 +635,9 @@ def graph_phase():
     axes[0].set_xlabel("primary nRMSE (online, 11 level+flow sensors × 4 long-gap scenarios)")
     axes[0].set_title("Graph phase: one training seed per graph")
     axes[0].grid(axis="y", visible=False)
-    sel = boot[(boot.subset == "primary: level+flow, long gaps") & ~boot.A.str.startswith("baseline")]
+    sel = boot[
+        (boot.subset == "primary: level+flow, long gaps") & ~boot.A.str.startswith("baseline")
+    ]
     for y, r in enumerate(sel.itertuples()):
         c = AQUA if r.ci_high < 0 else (ORANGE if r.ci_low > 0 else GRAY)
         axes[1].plot([r.ci_low, r.ci_high], [y, y], color=c, lw=2.5)
