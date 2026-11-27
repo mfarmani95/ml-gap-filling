@@ -1,25 +1,52 @@
-# Physics-Guided Sensor Reconstruction for SWaT
+# Physics-Guided Graph Neural Networks for Industrial Sensor Reconstruction
 
-**Reproducible research on missing-sensor reconstruction in industrial water-treatment systems.** This repository develops temporal graph neural networks (GNNs) that combine observed process signals, equipment connectivity, and approximate physical constraints to estimate missing sensor measurements in the Secure Water Treatment (SWaT) testbed.
+**Causal time-series reconstruction · Graph neural networks · Physics-informed machine learning**
 
-> **Project status:** Research and validation, not a production monitoring or safety-control system. The 2015 test interval remains reserved; all reported model scores below are from the 2015 validation period. The repository is private because SWaT data and derived traces are subject to access restrictions.
+An end-to-end PyTorch research system for reconstructing missing measurements in a six-stage industrial water-treatment process. It combines temporal modeling, graph attention over plant equipment, and calibrated physical constraints to estimate sensor values when individual channels—or an entire subsystem—become unavailable.
 
-## Overview
+**Technology:** `Python` · `PyTorch` · `Graph Attention` · `Time-Series Modeling` · `Physics-Guided Learning` · `Experiment Tracking` · `Automated Testing`
 
-Industrial sensor outages can remove a single measurement for minutes or hide an entire process stage. Local interpolation works retrospectively but cannot use future readings in a live system. This project studies **causal (online) reconstruction** using observations that remain available elsewhere in the plant, while also evaluating offline reconstruction separately.
+**Validated outcome:** A calibrated mass-balance loss reduced the primary online reconstruction nRMSE by **4.0%** over the documented-graph baseline, improving in all **five matched training seeds**. The documented graph also outperformed the broader statistical graph under matched configurations.
 
-The main research components are:
+[Architecture](#architecture-data-process-graph-and-physical-constraints) · [Evaluation results](#measured-validation-results) · [Reproduce figures](#reproduce-figures-and-inspect-the-evidence) · [Project files](#repository-structure)
 
-- **Temporal modeling:** 10-second temporal patches followed by per-second refinement for high-resolution reconstruction.
-- **Graph structure:** comparisons of statistical, documented physical/control, hybrid, fully connected, and randomized network topologies.
-- **Physics guidance:** training-only calibrated tank mass-balance and actuator–flow response penalties on reconstructed signals.
-- **Controlled evaluation:** fixed chronological splits, shared missingness scenarios, sensor-level metrics, and repeated training seeds for the physics ablations.
+> **Research status:** Completed GNN validation experiments; not a deployed monitoring or safety-control system. The reserved test period remains unopened. This repository is **private** because the SWaT recordings and derived traces are access-restricted.
 
-![Six-stage SWaT treatment process and measurement context](report_materials_complete/08_figures/main_figures/M01_swat_process.png)
+## Project at a glance
 
-SWaT models six connected treatment stages: raw-water storage, chemical dosing, ultrafiltration, dechlorination, reverse osmosis, and permeate/backwash handling. The modeling graph uses **53 nodes**: 25 sensors, 26 actuators, and two actuator-group nodes. [Explore the process and variables](report_materials_complete/01_project_overview/swat_physical_process.md).
+| Scope | Engineering and experimental evidence |
+| --- | --- |
+| **51 trained GNN runs** | Architecture iterations, graph ablations and controlled physics experiments |
+| **53-node process graph** | 25 sensor channels, 26 actuators and two actuator groups across six treatment stages |
+| **25 controlled physics runs** | Five configurations × five training seeds, using fixed evaluation protocols |
+| **27 reproducible figures** | Recreated from packaged numerical outputs, without raw process data or a GPU |
 
-## Key validation findings
+## The problem
+
+In industrial systems, a missing measurement is not always an isolated data-quality issue: multiple sensors can fail together, and a live estimator cannot inspect measurements that have not happened yet. This project focuses on **online, causal reconstruction** during 5- and 15-minute gaps, including correlated whole-stage outages. Offline reconstruction is evaluated separately.
+
+The key design question is whether a model can exploit **how the process actually operates**—pumps, valves, flow paths and tank storage—rather than treating sensor streams as unrelated features.
+
+## Architecture: data, process graph and physical constraints
+
+![Temporal GNN architecture for online sensor reconstruction](report_materials_complete/08_figures/main_figures/M02_gnn_v2_architecture.png)
+
+The implemented pipeline combines four engineering elements:
+
+1. **Process-aware data engineering:** audited 1 Hz sensor/actuator histories, chronological data partitions, train-only normalization, and repeatable gap masks.
+2. **Spatiotemporal GNN:** temporal attention over 10-second patches, typed graph connections, per-second refinement and a causal baseline anchor; the model predicts both estimates and uncertainty.
+3. **Physical regularization:** calibrated tank inflow/outflow balance and actuator-to-flow response residuals computed on the reconstructed trajectory, without inserting hidden ground truth.
+4. **Reproducible evaluation:** graph controls, matching seeds, channel-level diagnostics, paired comparisons, and regenerable figures with documented configuration provenance.
+
+The process representation includes six SWaT stages: raw-water storage, chemical dosing, ultrafiltration, dechlorination, reverse osmosis, and permeate/backwash handling. [View the plant-process schematic](report_materials_complete/08_figures/main_figures/M01_swat_process.png) and [documented physical relationships](report_materials_complete/01_project_overview/swat_physical_process.md).
+
+### Example: reconstructing a missing tank-level signal
+
+![Tank-level reconstruction examples under process-stage outages](report_materials_complete/08_figures/reconstruction_examples/P04a_tank_levels_median.png)
+
+These are **illustrative validation windows** using the same missing-data cases for the compared models; they are not a claim of test-set or live-plant performance. [See the figure catalogue](report_materials_complete/08_figures/FIGURE_CATALOG.csv) for the source predictions, masking rules and scenario details.
+
+## Measured validation results
 
 The latest controlled study evaluates five GNN configurations, with **five training seeds per configuration**. The primary endpoint is macro **online normalized RMSE (nRMSE)** over 11 level/flow sensors and four long-gap scenarios (5- and 15-minute single-sensor and whole-stage outages); lower is better. Values are mean ± standard deviation across seeds.
 
