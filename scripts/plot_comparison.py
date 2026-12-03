@@ -53,7 +53,9 @@ def series_for(mode, runs, lstm_run, tf_run, gnn_keys):
     out = [(label, colour, load_summary(runs / "baselines" / f"{cfg['baseline']}_val_summary.csv"))]
     for gnn in gnn_keys:
         colour, label = ps.RUN_STYLE[gnn]
-        out.append((label, colour, load_summary(runs / f"{cfg['prefix']}{gnn}" / "val_summary.csv")))
+        out.append(
+            (label, colour, load_summary(runs / f"{cfg['prefix']}{gnn}" / "val_summary.csv"))
+        )
     out.insert(2, (LSTM_LABEL, MAGENTA, load_summary(runs / lstm_run / "val_summary.csv")))
     out.insert(3, (TF_LABEL, BROWN, load_summary(runs / tf_run / "val_summary.csv")))
     return [s for s in out if s[2] is not None]
@@ -65,7 +67,9 @@ def fig_mae(data, out):
     for ax, (mode, series) in zip(axes, data.items(), strict=True):
         width = 0.8 / len(series)
         for i, (label, colour, df) in enumerate(series):
-            ax.bar(x + (i - (len(series) - 1) / 2) * width, df["mae"], width, label=label, color=colour)
+            ax.bar(
+                x + (i - (len(series) - 1) / 2) * width, df["mae"], width, label=label, color=colour
+            )
         ax.set_xticks(x, LABELS)
         ax.set_ylabel("MAE (lower is better)")
         ax.set_title(f"{MODES[mode]['title']}: MAE by gap scenario (validation period)")
@@ -169,7 +173,13 @@ def main():
         args.out / "lstm_training_curves.png",
     )
     rows = [
-        {"mode": mode, "model": label, "scenario": s, "mae": df.loc[s, "mae"], "rmse": df.loc[s, "rmse"]}
+        {
+            "mode": mode,
+            "model": label,
+            "scenario": s,
+            "mae": df.loc[s, "mae"],
+            "rmse": df.loc[s, "rmse"],
+        }
         for mode, series in data.items()
         for label, _, df in series
         for s in SCENARIOS

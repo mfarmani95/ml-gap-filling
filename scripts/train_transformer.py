@@ -48,7 +48,9 @@ def parse():
     p.add_argument("--pos-scale", type=float, default=0.1, help="weight of the position codes")
     p.add_argument("--local-kernel", type=int, default=5, help="conv over blocks (1 = off)")
     p.add_argument("--dropout", type=float, default=0.1)
-    p.add_argument("--coarse", type=int, default=10, help="attention runs on blocks of this many seconds")
+    p.add_argument(
+        "--coarse", type=int, default=10, help="attention runs on blocks of this many seconds"
+    )
     p.add_argument(
         "--skip",
         action=argparse.BooleanOptionalAction,

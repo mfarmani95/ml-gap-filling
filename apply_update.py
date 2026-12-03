@@ -11,11 +11,16 @@ raw = path.read_bytes().decode()
 crlf = "\r\n" in raw
 s = raw.replace("\r\n", "\n")
 old = "            n_features=5 if run_uses_anchor(config) else 4,\n"
-new = old + '            coarse=config.get("coarse", 1),\n            skip=config.get("skip", False),\n'
+new = (
+    old
+    + '            coarse=config.get("coarse", 1),\n            skip=config.get("skip", False),\n'
+)
 if 'coarse=config.get("coarse", 1)' in s:
     print("already applied:", path)
 elif s.count(old) != 1:
-    raise SystemExit(f"{path}: expected one match, found {s.count(old)}. Run apply_integration.py first.")
+    raise SystemExit(
+        f"{path}: expected one match, found {s.count(old)}. Run apply_integration.py first."
+    )
 else:
     s = s.replace(old, new)
     path.write_bytes((s.replace("\n", "\r\n") if crlf else s).encode())

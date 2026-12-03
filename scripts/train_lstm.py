@@ -49,7 +49,9 @@ def parse():
     p.add_argument("--layers", type=int, default=2)
     p.add_argument("--dropout", type=float, default=0.1)
     p.add_argument("--coarse", type=int, default=1, help="LSTM runs on blocks of this many seconds")
-    p.add_argument("--skip", action="store_true", help="head also sees the current-second embedding")
+    p.add_argument(
+        "--skip", action="store_true", help="head also sees the current-second embedding"
+    )
     p.add_argument("--lr", type=float, default=1e-3)
     p.add_argument("--eval-every", type=int, default=1000)
     p.add_argument("--val-stride", type=int, default=300)

@@ -33,32 +33,32 @@ edit(
             "from swat_gapfill.gnn.model import CausalImputer, GapImputerV2, SpatioTemporalImputer\n",
         ),
         (
-            'def load_run(name, plant, device):\n'
-            '    directory = RUNS / name\n'
+            "def load_run(name, plant, device):\n"
+            "    directory = RUNS / name\n"
             '    config = json.loads((directory / "config.json").read_text())\n',
-            'def run_uses_anchor(config):\n'
+            "def run_uses_anchor(config):\n"
             '    """Whether a run\'s inputs include the baseline-anchor feature (v2 and LSTM runs)."""\n'
             '    if config.get("model") == "lstm":\n'
             '        return bool(config.get("anchor", True))\n'
             '    return config.get("model", "v1") == "v2"\n'
-            '\n'
-            '\n'
-            'def load_run(name, plant, device):\n'
-            '    directory = RUNS / name\n'
+            "\n"
+            "\n"
+            "def load_run(name, plant, device):\n"
+            "    directory = RUNS / name\n"
             '    config = json.loads((directory / "config.json").read_text())\n'
             '    if config.get("model") == "lstm":\n'
-            '        model = LSTMImputer(\n'
-            '            len(plant.nodes),\n'
+            "        model = LSTMImputer(\n"
+            "            len(plant.nodes),\n"
             '            causal=config.get("online", False),\n'
             '            layout=config["layout"],\n'
             '            hidden=config["hidden"],\n'
             '            layers=config["layers"],\n'
             '            dropout=config.get("dropout", 0.1),\n'
-            '            n_features=5 if run_uses_anchor(config) else 4,\n'
-            '        ).to(device)\n'
+            "            n_features=5 if run_uses_anchor(config) else 4,\n"
+            "        ).to(device)\n"
             '        state = torch.load(directory / "best.pt", map_location=device, weights_only=True)\n'
-            '        model.load_state_dict(state)\n'
-            '        return model.eval(), config\n',
+            "        model.load_state_dict(state)\n"
+            "        return model.eval(), config\n",
         ),
     ],
 )
