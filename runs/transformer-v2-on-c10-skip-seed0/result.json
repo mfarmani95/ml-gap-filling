@@ -1,0 +1,20 @@
+{
+  "name": "transformer-v2-on-c10-skip-seed0",
+  "model": "transformer",
+  "heads": 4,
+  "pos_scale": 0.1,
+  "local_kernel": 5,
+  "coarse": 10,
+  "skip": true,
+  "parameters": 146234,
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "anchor": true,
+  "device": "cpu",
+  "amp": false,
+  "torch": "2.7.1+cpu",
+  "best_step": 20000,
+  "val_overall_mae": 0.16049021465808222,
+  "train_minutes": 115.9
+}

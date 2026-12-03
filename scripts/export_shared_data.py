@@ -28,7 +28,7 @@ import torch
 from swat_gapfill.gnn.data import load_plant
 from swat_gapfill.gnn.evaluate import window_batch
 from swat_gapfill.gnn.masking import baseline_fill, build_inputs, case_mask, eval_cases
-from swat_gapfill.gnn.runs import load_run
+from swat_gapfill.gnn.runs import load_run, run_uses_anchor
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "Data/shared"
@@ -112,7 +112,7 @@ def export_predictions(plant, runs, device):
             kind, model, offline, anchor = run.split(":")[1], None, None, False
         else:
             model, config = load_run(run, plant, device)
-            offline, anchor = not config.get("online"), config.get("model", "v1") == "v2"
+            offline, anchor = not config.get("online"), run_uses_anchor(config)
         parts = []
         for begin in range(0, len(cases), BATCH):
             part = cases.iloc[begin : begin + BATCH]

@@ -1,0 +1,16 @@
+{
+  "name": "lstm-probe",
+  "model": "lstm",
+  "layout": "joint",
+  "parameters": 110842,
+  "val_cases": 738,
+  "quick_cases": 94,
+  "online": false,
+  "anchor": true,
+  "device": "cpu",
+  "amp": false,
+  "torch": "2.7.1+cpu",
+  "best_step": 300,
+  "val_overall_mae": 0.1584852538628392,
+  "train_minutes": 12.4
+}

@@ -1,0 +1,22 @@
+{
+  "layout": "joint",
+  "name": "lstm-probe",
+  "seed": 0,
+  "steps": 300,
+  "batch": 8,
+  "window": 1800,
+  "hidden": 64,
+  "layers": 1,
+  "dropout": 0.1,
+  "lr": 0.001,
+  "eval_every": 300,
+  "val_stride": 7200,
+  "eval_batch": 32,
+  "online": false,
+  "no_anchor": false,
+  "no_amp": false,
+  "cpu": false,
+  "model": "lstm",
+  "graph": "none",
+  "anchor": true
+}

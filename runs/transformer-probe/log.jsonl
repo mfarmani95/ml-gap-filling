@@ -1,0 +1,5 @@
+{"meta": {"name": "transformer-probe", "model": "transformer", "heads": 4, "coarse": 10, "skip": true, "parameters": 145850, "val_cases": 738, "quick_cases": 94, "online": false, "anchor": true, "device": "cpu", "amp": false, "torch": "2.7.1+cpu"}}
+{"step": 100, "loss": -0.10179618000984192, "mse": 0.06187057122588158, "mae": 0.10981534421443939, "lr": 0.00079165953166556, "elapsed_s": 18.1}
+{"step": 200, "loss": -0.17865411937236786, "mse": 0.02857082709670067, "mae": 0.06401816010475159, "lr": 0.0002693323411929821, "elapsed_s": 38.5}
+{"step": 300, "loss": 0.9776065945625305, "mse": 0.0563228577375412, "mae": 0.04887427017092705, "lr": 3.437693132027837e-08, "elapsed_s": 59.6}
+{"step": 300, "val_quick_mae": 0.16017559682057272, "per_scenario": {"block300": 0.1716, "block60": 0.0908, "block900": 0.2244, "point": 0.0225, "stage300": 0.1957, "stage900": 0.2561, "overall": 0.1602}, "elapsed_s": 61.1, "best_step": 300}

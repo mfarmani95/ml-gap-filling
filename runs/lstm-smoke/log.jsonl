@@ -1,0 +1,3 @@
+{"meta": {"name": "lstm-smoke", "model": "lstm", "layout": "joint", "parameters": 747898, "val_cases": 1476, "quick_cases": 187, "online": false, "anchor": true, "device": "cpu", "amp": false, "torch": "2.7.1+cpu"}}
+{"step": 10, "val_quick_mae": 0.19848009036378889, "per_scenario": {"block300": 0.1568, "block60": 0.1148, "block900": 0.3166, "point": 0.0445, "stage300": 0.1979, "stage900": 0.3603, "overall": 0.1985}, "elapsed_s": 33.3, "best_step": 10}
+{"step": 20, "val_quick_mae": 0.19737527607442237, "per_scenario": {"block300": 0.1568, "block60": 0.1124, "block900": 0.323, "point": 0.0389, "stage300": 0.1965, "stage900": 0.3567, "overall": 0.1974}, "elapsed_s": 74.0, "best_step": 20}

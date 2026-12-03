@@ -25,7 +25,7 @@ import torch
 from swat_gapfill.gnn.data import load_plant
 from swat_gapfill.gnn.evaluate import evaluate_sums
 from swat_gapfill.gnn.masking import baseline_fill, eval_cases
-from swat_gapfill.gnn.runs import RUNS, load_run, model_fill
+from swat_gapfill.gnn.runs import RUNS, load_run, model_fill, run_uses_anchor
 from swat_gapfill.gnn.stats import LONG, cell_metrics, endpoint, level_flow
 
 OUT = RUNS / "eval_v3"
@@ -85,7 +85,7 @@ def main():
         else:
             model, config = load_run(run, plant, device)
             fill, online = model_fill(model), bool(config.get("online"))
-            offline, anchor = not online, config.get("model", "v1") == "v2"
+            offline, anchor = not online, run_uses_anchor(config)
             meta = {"config": config}
         sums = evaluate_sums(
             fill,

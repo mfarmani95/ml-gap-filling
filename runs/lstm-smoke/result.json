@@ -1,0 +1,16 @@
+{
+  "name": "lstm-smoke",
+  "model": "lstm",
+  "layout": "joint",
+  "parameters": 747898,
+  "val_cases": 1476,
+  "quick_cases": 187,
+  "online": false,
+  "anchor": true,
+  "device": "cpu",
+  "amp": false,
+  "torch": "2.7.1+cpu",
+  "best_step": 20,
+  "val_overall_mae": 0.1580780579659293,
+  "train_minutes": 2.2
+}

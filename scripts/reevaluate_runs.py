@@ -12,7 +12,7 @@ import torch
 from swat_gapfill.gnn.data import load_plant
 from swat_gapfill.gnn.evaluate import evaluate, summarize
 from swat_gapfill.gnn.masking import eval_cases
-from swat_gapfill.gnn.runs import RUNS, load_run, model_fill
+from swat_gapfill.gnn.runs import RUNS, load_run, model_fill, run_uses_anchor
 
 
 def main():
@@ -39,7 +39,7 @@ def main():
             device,
             batch_size=16,
             offline=not config.get("online"),
-            anchor=config.get("model", "v1") == "v2",
+            anchor=run_uses_anchor(config),
         )
         table.to_csv(RUNS / run / "val_metrics.csv", index=False)
         summary = summarize(table)

@@ -20,7 +20,7 @@ from swat_gapfill import plotstyle as ps
 from swat_gapfill.gnn.data import load_plant
 from swat_gapfill.gnn.evaluate import baseline_fill, window_batch
 from swat_gapfill.gnn.masking import build_inputs, case_mask, eval_cases
-from swat_gapfill.gnn.runs import load_run
+from swat_gapfill.gnn.runs import load_run, run_uses_anchor
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/swat/gnn-results/figures"
@@ -106,7 +106,7 @@ class Predictor:
             hidden,
             self.actuator,
             offline=offline,
-            anchor=config.get("model", "v1") == "v2",
+            anchor=run_uses_anchor(config),
         )
         with torch.no_grad(), torch.autocast("cuda", dtype=torch.bfloat16):
             mean, log_var = model(features, states)

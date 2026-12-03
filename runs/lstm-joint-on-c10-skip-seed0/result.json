@@ -1,0 +1,18 @@
+{
+  "name": "lstm-joint-on-c10-skip-seed0",
+  "model": "lstm",
+  "layout": "joint",
+  "coarse": 10,
+  "skip": true,
+  "parameters": 79034,
+  "val_cases": 17302,
+  "quick_cases": 2166,
+  "online": true,
+  "anchor": true,
+  "device": "cpu",
+  "amp": false,
+  "torch": "2.7.1+cpu",
+  "best_step": 20000,
+  "val_overall_mae": 0.15152023209341411,
+  "train_minutes": 78.6
+}
